@@ -1335,7 +1335,7 @@
       "score": 6,
       "why": "Polar bear chainsaw, decent absurd image",
       "inspiredBy": "Thanksgiving",
-      "status": "pending",
+      "status": "missed",
       "needsRender": false,
       "renderVersion": 1,
       "approvedVersion": null,
@@ -1343,7 +1343,7 @@
         "m/shitpost/shitpost-20261128-3/v1-feed.jpg"
       ],
       "attempts": 0,
-      "lastError": null,
+      "lastError": "not approved within 12h of its slot",
       "igMediaId": null,
       "postedAt": null,
       "renderedAt": "2026-11-21T16:22:32.914Z",
