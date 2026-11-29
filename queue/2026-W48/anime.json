@@ -1368,7 +1368,7 @@
       "score": 6,
       "why": "Suspicious teacup is a nice detail",
       "inspiredBy": "The Detective Is Already Dead S2 ep 8",
-      "status": "pending",
+      "status": "missed",
       "needsRender": false,
       "renderVersion": 1,
       "approvedVersion": null,
@@ -1376,7 +1376,7 @@
         "m/anime/anime-20261128-3/v1-feed.jpg"
       ],
       "attempts": 0,
-      "lastError": null,
+      "lastError": "not approved within 12h of its slot",
       "igMediaId": null,
       "postedAt": null,
       "renderedAt": "2026-11-21T16:17:57.064Z",
