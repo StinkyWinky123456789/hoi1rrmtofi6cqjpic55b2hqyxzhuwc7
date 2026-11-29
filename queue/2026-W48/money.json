@@ -1321,7 +1321,7 @@
       "score": 5,
       "why": "Saved versus gone, decent but predictable",
       "inspiredBy": "Black Friday",
-      "status": "pending",
+      "status": "missed",
       "needsRender": false,
       "renderVersion": 1,
       "approvedVersion": null,
@@ -1329,7 +1329,7 @@
         "m/money/money-20261128-2/v1-feed.jpg"
       ],
       "attempts": 0,
-      "lastError": null,
+      "lastError": "not approved within 12h of its slot",
       "igMediaId": null,
       "postedAt": null,
       "renderedAt": "2026-11-21T16:20:50.643Z",
