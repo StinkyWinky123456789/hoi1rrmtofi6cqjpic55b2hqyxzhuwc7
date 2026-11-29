@@ -1425,7 +1425,7 @@
       "score": 6,
       "why": "Receipt in other pants is relatable",
       "inspiredBy": "Black Friday",
-      "status": "pending",
+      "status": "missed",
       "needsRender": false,
       "renderVersion": 1,
       "approvedVersion": null,
@@ -1433,7 +1433,7 @@
         "m/shitpost/shitpost-20261128-5/v1-feed.jpg"
       ],
       "attempts": 0,
-      "lastError": null,
+      "lastError": "not approved within 12h of its slot",
       "igMediaId": null,
       "postedAt": null,
       "renderedAt": "2026-11-21T16:22:33.283Z",
