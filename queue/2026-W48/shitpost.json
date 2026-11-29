@@ -1289,7 +1289,7 @@
       "score": 6,
       "why": "Two waffle makers, turtle fits",
       "inspiredBy": "Black Friday",
-      "status": "pending",
+      "status": "missed",
       "needsRender": false,
       "renderVersion": 1,
       "approvedVersion": null,
@@ -1298,7 +1298,7 @@
         "m/shitpost/shitpost-20261128-2/v1-cover.jpg"
       ],
       "attempts": 0,
-      "lastError": null,
+      "lastError": "not approved within 12h of its slot",
       "igMediaId": null,
       "postedAt": null,
       "renderedAt": "2026-11-21T16:22:32.854Z",
