@@ -1512,7 +1512,7 @@
       "score": 5,
       "why": "Boss fight cart framing is serviceable",
       "inspiredBy": "Cyber Monday",
-      "status": "pending",
+      "status": "missed",
       "needsRender": false,
       "renderVersion": 1,
       "approvedVersion": null,
@@ -1520,7 +1520,7 @@
         "m/money/money-20261129-1/v1-feed.jpg"
       ],
       "attempts": 0,
-      "lastError": null,
+      "lastError": "not approved within 12h of its slot",
       "igMediaId": null,
       "postedAt": null,
       "renderedAt": "2026-11-21T16:21:00.438Z",
