@@ -1616,7 +1616,7 @@
       "score": 5,
       "why": "Fine contrast, seasonal tie feels forced",
       "inspiredBy": "Black Friday",
-      "status": "pending",
+      "status": "missed",
       "needsRender": false,
       "renderVersion": 1,
       "approvedVersion": null,
@@ -1624,7 +1624,7 @@
         "m/anime/anime-20261129-3/v1-feed.jpg"
       ],
       "attempts": 0,
-      "lastError": null,
+      "lastError": "not approved within 12h of its slot",
       "igMediaId": null,
       "postedAt": null,
       "renderedAt": "2026-11-21T16:18:10.453Z",
