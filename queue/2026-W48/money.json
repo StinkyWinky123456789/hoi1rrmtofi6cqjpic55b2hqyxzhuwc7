@@ -1715,7 +1715,7 @@
       "score": 4,
       "why": "Familiar long-term hold joke, little edge",
       "inspiredBy": "Nasdaq down 10% over 5 days",
-      "status": "pending",
+      "status": "missed",
       "needsRender": false,
       "renderVersion": 1,
       "approvedVersion": null,
@@ -1723,7 +1723,7 @@
         "m/money/money-20261129-5/v1-feed.jpg"
       ],
       "attempts": 0,
-      "lastError": null,
+      "lastError": "not approved within 12h of its slot",
       "igMediaId": null,
       "postedAt": null,
       "renderedAt": "2026-11-21T16:21:14.180Z",
