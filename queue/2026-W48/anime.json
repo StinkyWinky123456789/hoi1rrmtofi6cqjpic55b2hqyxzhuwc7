@@ -1559,7 +1559,7 @@
       "score": 6,
       "why": "Sword-protagonist line carries it",
       "inspiredBy": "Thanksgiving",
-      "status": "pending",
+      "status": "missed",
       "needsRender": false,
       "renderVersion": 1,
       "approvedVersion": null,
@@ -1573,7 +1573,7 @@
         "m/anime/anime-20261129-2/v1-07.jpg"
       ],
       "attempts": 0,
-      "lastError": null,
+      "lastError": "not approved within 12h of its slot",
       "igMediaId": null,
       "postedAt": null,
       "renderedAt": "2026-11-21T16:18:09.469Z",

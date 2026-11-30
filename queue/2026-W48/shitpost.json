@@ -1568,7 +1568,7 @@
       "score": 6,
       "why": "Kayak and no lake is crisp",
       "inspiredBy": "Cyber Monday",
-      "status": "pending",
+      "status": "missed",
       "needsRender": false,
       "renderVersion": 1,
       "approvedVersion": null,
@@ -1576,7 +1576,7 @@
         "m/shitpost/shitpost-20261129-3/v1-feed.jpg"
       ],
       "attempts": 0,
-      "lastError": null,
+      "lastError": "not approved within 12h of its slot",
       "igMediaId": null,
       "postedAt": null,
       "renderedAt": "2026-11-21T16:22:42.702Z",
