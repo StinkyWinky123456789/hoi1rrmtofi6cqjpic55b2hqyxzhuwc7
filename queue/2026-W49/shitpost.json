@@ -185,7 +185,7 @@
       "score": 7,
       "why": "Cat 3 AM wall escalation lands",
       "inspiredBy": "evergreen",
-      "status": "pending",
+      "status": "missed",
       "needsRender": false,
       "renderVersion": 1,
       "approvedVersion": null,
@@ -199,7 +199,7 @@
         "m/shitpost/shitpost-20261130-4/v1-07.jpg"
       ],
       "attempts": 0,
-      "lastError": null,
+      "lastError": "not approved within 12h of its slot",
       "igMediaId": null,
       "postedAt": null,
       "renderedAt": "2026-11-28T16:30:02.229Z",
