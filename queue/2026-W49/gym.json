@@ -133,7 +133,7 @@
       "score": 7,
       "why": "5:05 vs 6:00 is a sharp, specific beat",
       "inspiredBy": "evergreen",
-      "status": "pending",
+      "status": "missed",
       "needsRender": false,
       "renderVersion": 1,
       "approvedVersion": null,
@@ -141,7 +141,7 @@
         "m/gym/gym-20261130-3/v1-feed.jpg"
       ],
       "attempts": 0,
-      "lastError": null,
+      "lastError": "not approved within 12h of its slot",
       "igMediaId": null,
       "postedAt": null,
       "renderedAt": "2026-11-28T16:27:23.157Z",
