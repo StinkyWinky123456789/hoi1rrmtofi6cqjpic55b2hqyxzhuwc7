@@ -243,7 +243,7 @@
       "score": 6,
       "why": "Bread-shaped candle is specific and absurd",
       "inspiredBy": "Cyber Monday",
-      "status": "pending",
+      "status": "missed",
       "needsRender": false,
       "renderVersion": 1,
       "approvedVersion": null,
@@ -251,7 +251,7 @@
         "m/shitpost/shitpost-20261130-5/v1-feed.jpg"
       ],
       "attempts": 0,
-      "lastError": null,
+      "lastError": "not approved within 12h of its slot",
       "igMediaId": null,
       "postedAt": null,
       "renderedAt": "2026-11-28T16:30:03.091Z",
