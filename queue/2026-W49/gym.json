@@ -382,7 +382,7 @@
       "score": 7,
       "why": "Last Thursday's shaker escalates well",
       "inspiredBy": "evergreen",
-      "status": "pending",
+      "status": "missed",
       "needsRender": false,
       "renderVersion": 1,
       "approvedVersion": null,
@@ -390,7 +390,7 @@
         "m/gym/gym-20261201-3/v1-feed.jpg"
       ],
       "attempts": 0,
-      "lastError": null,
+      "lastError": "not approved within 12h of its slot",
       "igMediaId": null,
       "postedAt": null,
       "renderedAt": "2026-11-28T16:27:34.298Z",
