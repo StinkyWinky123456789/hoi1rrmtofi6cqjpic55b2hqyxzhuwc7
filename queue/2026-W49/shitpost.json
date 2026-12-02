@@ -288,7 +288,7 @@
       "score": 6,
       "why": "Egg bottle visual is gross but funny",
       "inspiredBy": "evergreen",
-      "status": "pending",
+      "status": "missed",
       "needsRender": false,
       "renderVersion": 1,
       "approvedVersion": null,
@@ -296,7 +296,7 @@
         "m/shitpost/shitpost-20261201-1/v1-feed.jpg"
       ],
       "attempts": 0,
-      "lastError": null,
+      "lastError": "not approved within 12h of its slot",
       "igMediaId": null,
       "postedAt": null,
       "renderedAt": "2026-11-28T16:30:03.224Z",
