@@ -420,7 +420,7 @@
       "score": 7,
       "why": "xX_Gojo_Xx wiki source is sharp",
       "inspiredBy": "evergreen",
-      "status": "pending",
+      "status": "missed",
       "needsRender": false,
       "renderVersion": 1,
       "approvedVersion": null,
@@ -429,7 +429,7 @@
         "m/anime/anime-20261201-4/v1-cover.jpg"
       ],
       "attempts": 0,
-      "lastError": null,
+      "lastError": "not approved within 12h of its slot",
       "igMediaId": null,
       "postedAt": null,
       "renderedAt": "2026-11-28T16:26:17.482Z",
