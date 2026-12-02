@@ -372,7 +372,7 @@
       "score": 7,
       "why": "Coworker anime small talk, very relatable",
       "inspiredBy": "evergreen",
-      "status": "pending",
+      "status": "missed",
       "needsRender": false,
       "renderVersion": 1,
       "approvedVersion": null,
@@ -380,7 +380,7 @@
         "m/anime/anime-20261201-3/v1-feed.jpg"
       ],
       "attempts": 0,
-      "lastError": null,
+      "lastError": "not approved within 12h of its slot",
       "igMediaId": null,
       "postedAt": null,
       "renderedAt": "2026-11-28T16:26:08.974Z",

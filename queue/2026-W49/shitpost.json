@@ -427,7 +427,7 @@
       "score": 6,
       "why": "Architect small-talk angle fits the image",
       "inspiredBy": "evergreen",
-      "status": "pending",
+      "status": "missed",
       "needsRender": false,
       "renderVersion": 1,
       "approvedVersion": null,
@@ -435,7 +435,7 @@
         "m/shitpost/shitpost-20261201-4/v1-feed.jpg"
       ],
       "attempts": 0,
-      "lastError": null,
+      "lastError": "not approved within 12h of its slot",
       "igMediaId": null,
       "postedAt": null,
       "renderedAt": "2026-11-28T16:30:16.398Z",
