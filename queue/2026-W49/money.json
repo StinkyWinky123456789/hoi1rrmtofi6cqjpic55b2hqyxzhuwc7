@@ -672,7 +672,7 @@
       "score": 7,
       "why": "$14 deliveries equal tiny house, clever",
       "inspiredBy": "evergreen",
-      "status": "pending",
+      "status": "missed",
       "needsRender": false,
       "renderVersion": 1,
       "approvedVersion": null,
@@ -681,7 +681,7 @@
         "m/money/money-20261202-4/v1-cover.jpg"
       ],
       "attempts": 0,
-      "lastError": null,
+      "lastError": "not approved within 12h of its slot",
       "igMediaId": null,
       "postedAt": null,
       "renderedAt": "2026-11-28T16:29:04.549Z",

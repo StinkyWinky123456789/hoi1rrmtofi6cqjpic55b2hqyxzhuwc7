@@ -663,7 +663,7 @@
       "score": 7,
       "why": "Ranked carts escalate to goose doorstop",
       "inspiredBy": "Cyber Monday",
-      "status": "pending",
+      "status": "missed",
       "needsRender": false,
       "renderVersion": 1,
       "approvedVersion": null,
@@ -677,7 +677,7 @@
         "m/shitpost/shitpost-20261202-4/v1-07.jpg"
       ],
       "attempts": 0,
-      "lastError": null,
+      "lastError": "not approved within 12h of its slot",
       "igMediaId": null,
       "postedAt": null,
       "renderedAt": "2026-11-28T16:30:29.891Z",
