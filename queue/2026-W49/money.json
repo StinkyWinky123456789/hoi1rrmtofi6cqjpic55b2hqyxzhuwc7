@@ -718,7 +718,7 @@
       "score": 6,
       "why": "Told 4 people, relatable specificity",
       "inspiredBy": "S&P 500 up 1.6%",
-      "status": "pending",
+      "status": "missed",
       "needsRender": false,
       "renderVersion": 1,
       "approvedVersion": null,
@@ -726,7 +726,7 @@
         "m/money/money-20261202-5/v1-feed.jpg"
       ],
       "attempts": 0,
-      "lastError": null,
+      "lastError": "not approved within 12h of its slot",
       "igMediaId": null,
       "postedAt": null,
       "renderedAt": "2026-11-28T16:29:05.062Z",
