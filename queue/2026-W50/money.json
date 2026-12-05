@@ -33,14 +33,22 @@
       "why": "'Trades on Saturdays' is sharp",
       "inspiredBy": "Crypto -29% 5-day",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/money/money-20261207-1/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:19:25.007Z",
+      "renderError": null,
+      "renderNote": "photo 1 of 20 for \"tired man staring laptop night\"",
+      "footageSource": null,
+      "visualSource": "https://pixabay.com/photos/work-workaholic-writer-programmer-1627703/",
+      "dupOf": null
     },
     {
       "id": "money-20261207-2",
@@ -77,14 +85,28 @@
       "why": "Specific leg betrayals, escalating, bettor loses",
       "inspiredBy": "evergreen",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/money/money-20261207-2/v1-01.jpg",
+        "m/money/money-20261207-2/v1-02.jpg",
+        "m/money/money-20261207-2/v1-03.jpg",
+        "m/money/money-20261207-2/v1-04.jpg",
+        "m/money/money-20261207-2/v1-05.jpg",
+        "m/money/money-20261207-2/v1-06.jpg",
+        "m/money/money-20261207-2/v1-07.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:19:27.636Z",
+      "renderError": null,
+      "renderNote": "photo 1 of 20 for \"sports fans couch reacting\"",
+      "footageSource": null,
+      "visualSource": "https://pixabay.com/photos/audience-soccer-stadium-1866738/",
+      "dupOf": "money-20261130-2"
     },
     {
       "id": "money-20261207-3",
@@ -114,14 +136,22 @@
       "why": "Round 11 flashback is specific",
       "inspiredBy": "boxing tonight",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/money/money-20261207-3/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:19:27.835Z",
+      "renderError": null,
+      "renderNote": "pool image (memedepot-templates)",
+      "footageSource": null,
+      "visualSource": "https://memedepot.com/cdn-cgi/imagedelivery/naCPMwxXX46-hrE49eZovw/eda7dc87-d7bf-4bbc-7e4b-9bd7f1e79700/width=3840",
+      "dupOf": null
     },
     {
       "id": "money-20261207-4",
@@ -154,14 +184,23 @@
       "why": "Team name fun to say, honest",
       "inspiredBy": "başakşehir vs fenerbahçe",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/money/money-20261207-4/v1.mp4",
+        "m/money/money-20261207-4/v1-cover.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:19:34.701Z",
+      "renderError": null,
+      "renderNote": "archive clip: \"From the Ground Up\" (1954), original sound; music: off (film sound); no FREESOUND_API_KEY",
+      "footageSource": "https://archive.org/details/FromtheG1954",
+      "visualSource": null,
+      "dupOf": null
     },
     {
       "id": "money-20261207-5",
@@ -195,14 +234,22 @@
       "why": "Method-of-victory prop is specific, joke on bettor",
       "inspiredBy": "boxing tonight",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/money/money-20261207-5/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:19:35.082Z",
+      "renderError": null,
+      "renderNote": "photo 1 of 20 for \"friends watching boxing living room\"; photo 1 of 20 for \"man head in hands couch\"",
+      "footageSource": null,
+      "visualSource": "https://pixabay.com/photos/whisky-modern-face-of-whisky-8381774/",
+      "dupOf": null
     },
     {
       "id": "money-20261208-1",
@@ -238,14 +285,22 @@
       "why": "Tax-loss harvesting slang, good cope",
       "inspiredBy": "Crypto -29%",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/money/money-20261208-1/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:19:36.074Z",
+      "renderError": null,
+      "renderNote": "meme template \"Tuxedo Winnie the Pooh\"",
+      "footageSource": null,
+      "visualSource": "https://api.memegen.link/images/pooh/Losing_$400_on_a_coin/Calling_it_'tax--loss_harvesting'.png?width=1080",
+      "dupOf": null
     },
     {
       "id": "money-20261208-2",
@@ -275,14 +330,22 @@
       "why": "Pokémon ignore gag fits credit cards",
       "inspiredBy": "evergreen",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/money/money-20261208-2/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:19:36.221Z",
+      "renderError": null,
+      "renderNote": "pool image (memedepot-templates)",
+      "footageSource": null,
+      "visualSource": "https://memedepot.com/cdn-cgi/imagedelivery/naCPMwxXX46-hrE49eZovw/4898e042-073c-415d-deff-7960a6340100/width=3840",
+      "dupOf": null
     },
     {
       "id": "money-20261208-3",
@@ -312,14 +375,22 @@
       "why": "Obituary ticket, couch cushion HP funny",
       "inspiredBy": "boxing tonight",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/money/money-20261208-3/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:19:36.559Z",
+      "renderError": null,
+      "renderNote": "photo 1 of 20 for \"boxing fans reacting bar tv\"",
+      "footageSource": null,
+      "visualSource": "https://pixabay.com/photos/beautiful-woman-portrait-fan-woman-8074997/",
+      "dupOf": null
     },
     {
       "id": "money-20261208-4",
@@ -352,14 +423,23 @@
       "why": "Rented sports car profile pic lands",
       "inspiredBy": "evergreen",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/money/money-20261208-4/v1.mp4",
+        "m/money/money-20261208-4/v1-cover.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:19:47.596Z",
+      "renderError": null,
+      "renderNote": "Pixabay clip pb202987 (1 of 20 for \"man suspicious squinting at smartphone\"); music: none (add tracks to assets/audio); no FREESOUND_API_KEY",
+      "footageSource": "https://pixabay.com/videos/id-202987/",
+      "visualSource": null,
+      "dupOf": null
     },
     {
       "id": "money-20261208-5",
@@ -389,14 +469,22 @@
       "why": "Armchair ref self-roast, relatable",
       "inspiredBy": "boxing tonight",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/money/money-20261208-5/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:19:48.111Z",
+      "renderError": null,
+      "renderNote": "photo 1 of 20 for \"man yelling at tv couch\"",
+      "footageSource": null,
+      "visualSource": "https://pixabay.com/photos/man-sofa-coffee-mug-cup-drink-2178466/",
+      "dupOf": null
     },
     {
       "id": "money-20261209-1",
@@ -434,14 +522,22 @@
       "why": "Relatable reinstall escalation, familiar",
       "inspiredBy": "market red day",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/money/money-20261209-1/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:19:49.382Z",
+      "renderError": null,
+      "renderNote": "meme template \"Galaxy Brain\"",
+      "footageSource": null,
+      "visualSource": "https://api.memegen.link/images/gb/Checking_my_portfolio_daily/Checking_it_hourly/Checking_crypto_at_3_AM/Deleting_the_app,_reinstalling_in_4_minutes.png?width=1080",
+      "dupOf": null
     },
     {
       "id": "money-20261209-2",
@@ -478,14 +574,28 @@
       "why": "Round escalation, Tony on TV",
       "inspiredBy": "boxing tonight",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/money/money-20261209-2/v1-01.jpg",
+        "m/money/money-20261209-2/v1-02.jpg",
+        "m/money/money-20261209-2/v1-03.jpg",
+        "m/money/money-20261209-2/v1-04.jpg",
+        "m/money/money-20261209-2/v1-05.jpg",
+        "m/money/money-20261209-2/v1-06.jpg",
+        "m/money/money-20261209-2/v1-07.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:19:51.375Z",
+      "renderError": null,
+      "renderNote": "photo 1 of 20 for \"boxing fans bar\"",
+      "footageSource": null,
+      "visualSource": "https://pixabay.com/photos/beautiful-woman-portrait-fan-woman-8074997/",
+      "dupOf": null
     },
     {
       "id": "money-20261209-3",
@@ -521,14 +631,22 @@
       "why": "Decent grocery-store paper-loss line",
       "inspiredBy": "crypto -29%",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/money/money-20261209-3/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:19:52.241Z",
+      "renderError": null,
+      "renderNote": "meme template \"Woman Yelling at a Cat\"",
+      "footageSource": null,
+      "visualSource": "https://api.memegen.link/images/woman-cat/Me:_'it's_only_down_on_paper!'/The_grocery_store:_'we_take_actual_money'.png?width=1080",
+      "dupOf": null
     },
     {
       "id": "money-20261209-4",
@@ -561,14 +679,23 @@
       "why": "Post knew what it was doing",
       "inspiredBy": "manchester united standings",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/money/money-20261209-4/v1.mp4",
+        "m/money/money-20261209-4/v1-cover.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:19:59.628Z",
+      "renderError": null,
+      "renderNote": "Pixabay clip pb202760 (1 of 20 for \"soccer fans devastated watching tv bar\"); music: none (add tracks to assets/audio); no FREESOUND_API_KEY",
+      "footageSource": "https://pixabay.com/videos/id-202760/",
+      "visualSource": null,
+      "dupOf": null
     },
     {
       "id": "money-20261209-5",
@@ -605,14 +732,22 @@
       "why": "Fine 'at home' format, boring payoff",
       "inspiredBy": "S&P -1.5%",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/money/money-20261209-5/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:20:00.301Z",
+      "renderError": null,
+      "renderNote": "meme template \"We Have Food at Home\"",
+      "footageSource": null,
+      "visualSource": "https://api.memegen.link/images/home/Me:_Can_we_buy_something_exciting~q/Mom:_We_have_a_401k_at_home./401k_at_home:_down_1.5~p,_boring.png?width=1080",
+      "dupOf": null
     },
     {
       "id": "money-20261210-1",
@@ -642,14 +777,22 @@
       "why": "Seagull escalation fits, nothing fresh",
       "inspiredBy": "Crypto -29% 5-day",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/money/money-20261210-1/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:20:00.477Z",
+      "renderError": null,
+      "renderNote": "pool image (memedepot-templates)",
+      "footageSource": null,
+      "visualSource": "https://memedepot.com/cdn-cgi/imagedelivery/naCPMwxXX46-hrE49eZovw/7c042c38-0b0f-4717-063e-3ae5a0d9fb00/width=3840",
+      "dupOf": null
     },
     {
       "id": "money-20261210-2",
@@ -679,14 +822,22 @@
       "why": "Relatable but plain",
       "inspiredBy": "Crypto -6.8% Saturday",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/money/money-20261210-2/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:20:01.122Z",
+      "renderError": null,
+      "renderNote": "photo 1 of 20 for \"man staring phone dinner table\"",
+      "footageSource": null,
+      "visualSource": "https://pixabay.com/photos/happy-valentines-day-couple-1807617/",
+      "dupOf": null
     },
     {
       "id": "money-20261210-3",
@@ -716,14 +867,22 @@
       "why": "Gatsby toast works, mild",
       "inspiredBy": "Nasdaq -2.4%",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/money/money-20261210-3/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:20:01.425Z",
+      "renderError": null,
+      "renderNote": "pool image (memedepot-templates)",
+      "footageSource": null,
+      "visualSource": "https://memedepot.com/cdn-cgi/imagedelivery/naCPMwxXX46-hrE49eZovw/0297e85a-0941-475b-a720-708bf237d000/width=3840",
+      "dupOf": null
     },
     {
       "id": "money-20261210-4",
@@ -756,14 +915,23 @@
       "why": "Trapdoor fine-print, specific 30x",
       "inspiredBy": "evergreen",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/money/money-20261210-4/v1.mp4",
+        "m/money/money-20261210-4/v1-cover.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:20:08.844Z",
+      "renderError": null,
+      "renderNote": "archive clip: \"Make Mine Freedom\" (1948), original sound; music: off (film sound); no FREESOUND_API_KEY",
+      "footageSource": "https://archive.org/details/MakeMine1948",
+      "visualSource": null,
+      "dupOf": null
     },
     {
       "id": "money-20261210-5",
@@ -793,14 +961,22 @@
       "why": "Entertainment budget rent, predictable",
       "inspiredBy": "boxing tonight",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/money/money-20261210-5/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:20:09.373Z",
+      "renderError": null,
+      "renderNote": "photo 1 of 20 for \"boxing ring crowd cheering\"",
+      "footageSource": null,
+      "visualSource": "https://pixabay.com/photos/audience-band-club-concert-crowd-1850665/",
+      "dupOf": null
     },
     {
       "id": "money-20261211-1",
@@ -830,14 +1006,22 @@
       "why": "41 refreshes is a nice detail",
       "inspiredBy": "Crypto -6.8% Saturday",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/money/money-20261211-1/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:20:09.999Z",
+      "renderError": null,
+      "renderNote": "photo 1 of 20 for \"phone red chart screen\"",
+      "footageSource": null,
+      "visualSource": "https://pixabay.com/photos/apple-earnings-tablet-chart-6498050/",
+      "dupOf": null
     },
     {
       "id": "money-20261211-2",
@@ -874,14 +1058,28 @@
       "why": "Air fryer display model is specific",
       "inspiredBy": "evergreen",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/money/money-20261211-2/v1-01.jpg",
+        "m/money/money-20261211-2/v1-02.jpg",
+        "m/money/money-20261211-2/v1-03.jpg",
+        "m/money/money-20261211-2/v1-04.jpg",
+        "m/money/money-20261211-2/v1-05.jpg",
+        "m/money/money-20261211-2/v1-06.jpg",
+        "m/money/money-20261211-2/v1-07.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:20:13.047Z",
+      "renderError": null,
+      "renderNote": "photo 1 of 20 for \"shopping cart cash\"",
+      "footageSource": null,
+      "visualSource": "https://pixabay.com/photos/shopping-venture-coins-money-5196890/",
+      "dupOf": null
     },
     {
       "id": "money-20261211-3",
@@ -911,14 +1109,22 @@
       "why": "Sick/well works, setup cluttered",
       "inspiredBy": "S&P -1.5% vs crypto -29%",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/money/money-20261211-3/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:20:13.128Z",
+      "renderError": null,
+      "renderNote": "archive still: \"Preventing the Spread of Disease\" (1940)",
+      "footageSource": null,
+      "visualSource": "https://archive.org/details/Preventi1940",
+      "dupOf": null
     },
     {
       "id": "money-20261211-4",
@@ -951,14 +1157,23 @@
       "why": "Pizza as only asset is funny",
       "inspiredBy": "evergreen",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/money/money-20261211-4/v1.mp4",
+        "m/money/money-20261211-4/v1-cover.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:20:20.739Z",
+      "renderError": null,
+      "renderNote": "Pixabay clip pb184510 (1 of 20 for \"man opening fridge at night kitchen\"); music: none (add tracks to assets/audio); no FREESOUND_API_KEY",
+      "footageSource": "https://pixabay.com/videos/id-184510/",
+      "visualSource": null,
+      "dupOf": null
     },
     {
       "id": "money-20261211-5",
@@ -988,14 +1203,22 @@
       "why": "Clean but familiar paper-gains joke",
       "inspiredBy": "crypto -29%",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/money/money-20261211-5/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:20:21.380Z",
+      "renderError": null,
+      "renderNote": "photo 1 of 20 for \"empty wallet on table\"",
+      "footageSource": null,
+      "visualSource": "https://pixabay.com/photos/laptop-hands-gadgets-iphone-apple-1842297/",
+      "dupOf": null
     },
     {
       "id": "money-20261212-1",
@@ -1029,14 +1252,22 @@
       "why": "Brunch drop is fine, generic",
       "inspiredBy": "Crypto -6.8% Saturday",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/money/money-20261212-1/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:20:22.931Z",
+      "renderError": null,
+      "renderNote": "photo 1 of 20 for \"empty stock exchange evening\"; photo 1 of 20 for \"man shocked looking at phone restaurant\"",
+      "footageSource": null,
+      "visualSource": "https://pixabay.com/photos/blur-chart-computer-data-finance-1853262/",
+      "dupOf": null
     },
     {
       "id": "money-20261212-2",
@@ -1072,14 +1303,22 @@
       "why": "Judges screaming bit, drake generic",
       "inspiredBy": "boxing tonight",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/money/money-20261212-2/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:20:24.152Z",
+      "renderError": null,
+      "renderNote": "meme template \"Drakeposting\"",
+      "footageSource": null,
+      "visualSource": "https://api.memegen.link/images/drake/Enjoying_the_boxing_card/Screaming_at_judges_with_a_ticket_live.png?width=1080",
+      "dupOf": null
     },
     {
       "id": "money-20261212-3",
@@ -1109,14 +1348,22 @@
       "why": "Seagull fits, duplicate of 10",
       "inspiredBy": "Crypto -6.8% on Saturday",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/money/money-20261212-3/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:20:24.861Z",
+      "renderError": null,
+      "renderNote": "photo 1 of 20 for \"man stressed looking at phone\"",
+      "footageSource": null,
+      "visualSource": "https://pixabay.com/photos/desperate-think-stressed-out-5011953/",
+      "dupOf": null
     },
     {
       "id": "money-20261212-4",
@@ -1149,14 +1396,23 @@
       "why": "Relatable avoidance, clean line",
       "inspiredBy": "evergreen",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/money/money-20261212-4/v1.mp4",
+        "m/money/money-20261212-4/v1-cover.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:20:32.473Z",
+      "renderError": null,
+      "renderNote": "Pixabay clip pb233390 (1 of 20 for \"tired man staring at phone dark room\"); music: none (add tracks to assets/audio); no FREESOUND_API_KEY",
+      "footageSource": "https://pixabay.com/videos/id-233390/",
+      "visualSource": null,
+      "dupOf": null
     },
     {
       "id": "money-20261212-5",
@@ -1194,14 +1450,22 @@
       "why": "Wedding vows escalation lands somewhat",
       "inspiredBy": "red market day",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/money/money-20261212-5/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:20:33.635Z",
+      "renderError": null,
+      "renderNote": "meme template \"Galaxy Brain\"",
+      "footageSource": null,
+      "visualSource": "https://api.memegen.link/images/gb/Check_portfolio_once_a_day/Check_it_every_hour/Check_it_in_the_shower/Check_it_during_the_wedding_vows.png?width=1080",
+      "dupOf": null
     },
     {
       "id": "money-20261213-1",
@@ -1231,14 +1495,22 @@
       "why": "Relatable, Denver detail helps",
       "inspiredBy": "Denver weather",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/money/money-20261213-1/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:20:33.834Z",
+      "renderError": null,
+      "renderNote": "pool image (memedepot-templates)",
+      "footageSource": null,
+      "visualSource": "https://memedepot.com/cdn-cgi/imagedelivery/naCPMwxXX46-hrE49eZovw/91d30549-dada-4f24-793f-add6172cdc00/width=3840",
+      "dupOf": null
     },
     {
       "id": "money-20261213-2",
@@ -1275,14 +1547,28 @@
       "why": "Roman emperor demotion, rice haiku",
       "inspiredBy": "evergreen",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/money/money-20261213-2/v1-01.jpg",
+        "m/money/money-20261213-2/v1-02.jpg",
+        "m/money/money-20261213-2/v1-03.jpg",
+        "m/money/money-20261213-2/v1-04.jpg",
+        "m/money/money-20261213-2/v1-05.jpg",
+        "m/money/money-20261213-2/v1-06.jpg",
+        "m/money/money-20261213-2/v1-07.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:20:36.688Z",
+      "renderError": null,
+      "renderNote": "photo 1 of 20 for \"empty wallet cash\"",
+      "footageSource": null,
+      "visualSource": "https://pixabay.com/photos/wallet-coins-euro-money-exchange-2754172/",
+      "dupOf": null
     },
     {
       "id": "money-20261213-3",
@@ -1318,14 +1604,22 @@
       "why": "Landlord line is solid",
       "inspiredBy": "Crypto -29%",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/money/money-20261213-3/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:20:37.538Z",
+      "renderError": null,
+      "renderNote": "meme template \"Cheems\"",
+      "footageSource": null,
+      "visualSource": "https://api.memegen.link/images/cheems/coin_down_29~p_in_5_days/landlord_says_paper_losses_aren't_rent.png?width=1080",
+      "dupOf": null
     },
     {
       "id": "money-20261213-4",
@@ -1358,14 +1652,23 @@
       "why": "Relegation zone wallet is crisp",
       "inspiredBy": "manchester united standings",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/money/money-20261213-4/v1.mp4",
+        "m/money/money-20261213-4/v1-cover.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:20:48.150Z",
+      "renderError": null,
+      "renderNote": "Pixabay clip pb202749 (1 of 20 for \"sports fans watching soccer on couch\"); music: none (add tracks to assets/audio); no FREESOUND_API_KEY",
+      "footageSource": "https://pixabay.com/videos/id-202749/",
+      "visualSource": null,
+      "dupOf": null
     },
     {
       "id": "money-20261213-5",
@@ -1395,14 +1698,22 @@
       "why": "Wholesome, off-voice for page",
       "inspiredBy": "Denver weather",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/money/money-20261213-5/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:20:48.314Z",
+      "renderError": null,
+      "renderNote": "pool image (memedepot-templates)",
+      "footageSource": null,
+      "visualSource": "https://memedepot.com/cdn-cgi/imagedelivery/naCPMwxXX46-hrE49eZovw/5133f0b7-a9bf-48b9-6fb1-809b30b26000/width=3840",
+      "dupOf": null
     }
   ]
 }

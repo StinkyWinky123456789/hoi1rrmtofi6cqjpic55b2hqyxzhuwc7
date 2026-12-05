@@ -36,14 +36,23 @@
       "why": "Spotter fingers at 70 percent, sharp",
       "inspiredBy": "evergreen",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/gym/gym-20261207-1/v1.mp4",
+        "m/gym/gym-20261207-1/v1-cover.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:18:09.799Z",
+      "renderError": null,
+      "renderNote": "Pixabay clip pb231259 (1 of 20 for \"spotter helping bench press gym\"); music: none (add tracks to assets/audio); no FREESOUND_API_KEY",
+      "footageSource": "https://pixabay.com/videos/id-231259/",
+      "visualSource": null,
+      "dupOf": null
     },
     {
       "id": "gym-20261207-2",
@@ -80,14 +89,22 @@
       "why": "Specific cold brew vs pre-workout panic",
       "inspiredBy": "evergreen",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/gym/gym-20261207-2/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:18:10.635Z",
+      "renderError": null,
+      "renderNote": "meme template \"Panik Kalm Panik\"",
+      "footageSource": null,
+      "visualSource": "https://api.memegen.link/images/panik-kalm-panik/Ears_start_tingling/Pre--workout_kicking_in,_nice/I_haven't_taken_any._That's_cold_brew_~h3..png?width=1080",
+      "dupOf": null
     },
     {
       "id": "gym-20261207-3",
@@ -117,14 +134,22 @@
       "why": "Half scoop versus ego, sharp and specific",
       "inspiredBy": "evergreen",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/gym/gym-20261207-3/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:18:11.163Z",
+      "renderError": null,
+      "renderNote": "photo 1 of 20 for \"pre-workout scoop powder tub\"",
+      "footageSource": null,
+      "visualSource": "https://pixabay.com/photos/spices-chilies-paprika-powder-370114/",
+      "dupOf": null
     },
     {
       "id": "gym-20261207-4",
@@ -161,14 +186,28 @@
       "why": "Gym archetypes specific, strong squat rack observations",
       "inspiredBy": "evergreen",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/gym/gym-20261207-4/v1-01.jpg",
+        "m/gym/gym-20261207-4/v1-02.jpg",
+        "m/gym/gym-20261207-4/v1-03.jpg",
+        "m/gym/gym-20261207-4/v1-04.jpg",
+        "m/gym/gym-20261207-4/v1-05.jpg",
+        "m/gym/gym-20261207-4/v1-06.jpg",
+        "m/gym/gym-20261207-4/v1-07.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:18:13.668Z",
+      "renderError": null,
+      "renderNote": "photo 1 of 20 for \"gym people lifting\"",
+      "footageSource": null,
+      "visualSource": "https://pixabay.com/photos/family-parent-baby-father-mom-9050396/",
+      "dupOf": null
     },
     {
       "id": "gym-20261207-5",
@@ -206,14 +245,22 @@
       "why": "Eyelashes escalation is fresh and punchy",
       "inspiredBy": "evergreen",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/gym/gym-20261207-5/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:18:14.576Z",
+      "renderError": null,
+      "renderNote": "meme template \"Gru's Plan\"",
+      "footageSource": null,
+      "visualSource": "https://api.memegen.link/images/gru/Take_a_'safe'_half_scoop/Feel_nothing_at_minute_10/Take_another_half_scoop/Hear_my_own_eyelashes.png?width=1080",
+      "dupOf": null
     },
     {
       "id": "gym-20261208-1",
@@ -246,14 +293,23 @@
       "why": "Day 2 creatine hope is sharp",
       "inspiredBy": "evergreen",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/gym/gym-20261208-1/v1.mp4",
+        "m/gym/gym-20261208-1/v1-cover.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:18:21.547Z",
+      "renderError": null,
+      "renderNote": "archive clip: \"As Boys Grow\" (1957), original sound; music: off (film sound); no FREESOUND_API_KEY",
+      "footageSource": "https://archive.org/details/AsBoysGr1957",
+      "visualSource": null,
+      "dupOf": null
     },
     {
       "id": "gym-20261208-2",
@@ -290,14 +346,22 @@
       "why": "Tripod twist is specific and sharp",
       "inspiredBy": "evergreen",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/gym/gym-20261208-2/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:18:22.435Z",
+      "renderError": null,
+      "renderNote": "meme template \"Panik Kalm Panik\"",
+      "footageSource": null,
+      "visualSource": "https://api.memegen.link/images/panik-kalm-panik/Every_squat_rack_is_taken/One_guy_is_packing_up_to_leave/He's_just_getting_his_tripod.png?width=1080",
+      "dupOf": null
     },
     {
       "id": "gym-20261208-3",
@@ -327,14 +391,22 @@
       "why": "Silent 5:30 AM nodding is spot on",
       "inspiredBy": "evergreen",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/gym/gym-20261208-3/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:18:23.030Z",
+      "renderError": null,
+      "renderNote": "photo 1 of 20 for \"early morning gym lifters dark\"",
+      "footageSource": null,
+      "visualSource": "https://pixabay.com/photos/tree-dawn-morning-sun-sunrise-3189339/",
+      "dupOf": null
     },
     {
       "id": "gym-20261208-4",
@@ -370,14 +442,22 @@
       "why": "Denver specificity helps, shorts bit familiar",
       "inspiredBy": "denver weather",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/gym/gym-20261208-4/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:18:24.191Z",
+      "renderError": null,
+      "renderNote": "meme template \"Drakeposting\"",
+      "footageSource": null,
+      "visualSource": "https://api.memegen.link/images/drake/Checking_the_Denver_weather_first/Going_anyway._Shorts._Snow._Scoop..png?width=1080",
+      "dupOf": null
     },
     {
       "id": "gym-20261208-5",
@@ -407,14 +487,22 @@
       "why": "Shadowboxing the fridge is funny and visual",
       "inspiredBy": "boxing tonight",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/gym/gym-20261208-5/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:18:24.811Z",
+      "renderError": null,
+      "renderNote": "photo 1 of 20 for \"man shadowboxing in kitchen\"",
+      "footageSource": null,
+      "visualSource": "https://pixabay.com/photos/valentines-day-background-people-2561053/",
+      "dupOf": null
     },
     {
       "id": "gym-20261209-1",
@@ -447,14 +535,23 @@
       "why": "Influencer hogging rack, clear scenario",
       "inspiredBy": "evergreen",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/gym/gym-20261209-1/v1.mp4",
+        "m/gym/gym-20261209-1/v1-cover.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:18:31.984Z",
+      "renderError": null,
+      "renderNote": "archive clip: \"Breath-Takers, 2\", original sound; music: off (film sound); no FREESOUND_API_KEY",
+      "footageSource": "https://archive.org/details/breath_takers_2",
+      "visualSource": null,
+      "dupOf": null
     },
     {
       "id": "gym-20261209-2",
@@ -491,14 +588,22 @@
       "why": "Relatable program-hopping, clear format",
       "inspiredBy": "evergreen",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/gym/gym-20261209-2/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:18:32.874Z",
+      "renderError": null,
+      "renderNote": "meme template \"Distracted Boyfriend\"",
+      "footageSource": null,
+      "visualSource": "https://api.memegen.link/images/db/My_12--week_program/Me,_week_2/A_stranger's_'one_weird_curl'_video.png?width=1080",
+      "dupOf": null
     },
     {
       "id": "gym-20261209-3",
@@ -528,14 +633,22 @@
       "why": "Cable row hog catharsis, relatable",
       "inspiredBy": "evergreen",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/gym/gym-20261209-3/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:18:32.901Z",
+      "renderError": null,
+      "renderNote": "archive still: \"Hope Is in Your Hand\" (1960)",
+      "footageSource": null,
+      "visualSource": "https://archive.org/details/0247_Hope_Is_in_Your_Hand_18_11_36_00",
+      "dupOf": null
     },
     {
       "id": "gym-20261209-4",
@@ -572,14 +685,28 @@
       "why": "Minute-by-minute scoop arc escalates well",
       "inspiredBy": "evergreen",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/gym/gym-20261209-4/v1-01.jpg",
+        "m/gym/gym-20261209-4/v1-02.jpg",
+        "m/gym/gym-20261209-4/v1-03.jpg",
+        "m/gym/gym-20261209-4/v1-04.jpg",
+        "m/gym/gym-20261209-4/v1-05.jpg",
+        "m/gym/gym-20261209-4/v1-06.jpg",
+        "m/gym/gym-20261209-4/v1-07.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:18:36.476Z",
+      "renderError": null,
+      "renderNote": "photo 1 of 20 for \"shaker bottle gym\"",
+      "footageSource": null,
+      "visualSource": "https://pixabay.com/photos/whey-supplement-vitamins-dumbbell-6759621/",
+      "dupOf": null
     },
     {
       "id": "gym-20261209-5",
@@ -616,14 +743,22 @@
       "why": "Relatable rest-day gym visit lie",
       "inspiredBy": "evergreen",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/gym/gym-20261209-5/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:18:37.662Z",
+      "renderError": null,
+      "renderNote": "meme template \"Left Exit 12 Off Ramp\"",
+      "footageSource": null,
+      "visualSource": "https://api.memegen.link/images/exit/Rest_day/Me_in_my_car/'Just_checking_if_the_gym_is_busy'.png?width=1080",
+      "dupOf": null
     },
     {
       "id": "gym-20261210-1",
@@ -656,14 +791,23 @@
       "why": "Mile 0.2 punchline is specific",
       "inspiredBy": "Manchester United standings",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/gym/gym-20261210-1/v1.mp4",
+        "m/gym/gym-20261210-1/v1-cover.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:18:45.156Z",
+      "renderError": null,
+      "renderNote": "Pixabay clip pb202753 (1 of 20 for \"man walking treadmill gym watching tv\"); music: none (add tracks to assets/audio); no FREESOUND_API_KEY",
+      "footageSource": "https://pixabay.com/videos/id-202753/",
+      "visualSource": null,
+      "dupOf": null
     },
     {
       "id": "gym-20261210-2",
@@ -693,14 +837,22 @@
       "why": "Crawling to car after legs lands visually",
       "inspiredBy": "evergreen",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/gym/gym-20261210-2/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:18:45.194Z",
+      "renderError": null,
+      "renderNote": "archive still: \"We Drivers (1935 edition)\" (1936)",
+      "footageSource": null,
+      "visualSource": "https://archive.org/details/WeDriver1936",
+      "dupOf": null
     },
     {
       "id": "gym-20261210-3",
@@ -730,14 +882,22 @@
       "why": "Last set versus ride, clever twist",
       "inspiredBy": "evergreen",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/gym/gym-20261210-3/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:18:45.800Z",
+      "renderError": null,
+      "renderNote": "photo 1 of 20 for \"man lifting dumbbells gym\"",
+      "footageSource": null,
+      "visualSource": "https://pixabay.com/photos/exercise-weightlifting-2728326/",
+      "dupOf": null
     },
     {
       "id": "gym-20261210-4",
@@ -767,14 +927,22 @@
       "why": "Split-explainer debuff is a good bit",
       "inspiredBy": "evergreen",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/gym/gym-20261210-4/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:18:46.439Z",
+      "renderError": null,
+      "renderNote": "photo 1 of 20 for \"gym front desk check in\"",
+      "footageSource": null,
+      "visualSource": "https://pixabay.com/photos/receptionists-phone-call-hotel-5975962/",
+      "dupOf": null
     },
     {
       "id": "gym-20261210-5",
@@ -804,14 +972,22 @@
       "why": "Flavor fatigue pool taste is specific",
       "inspiredBy": "evergreen",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/gym/gym-20261210-5/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:18:46.634Z",
+      "renderError": null,
+      "renderNote": "pool image (memedepot-templates)",
+      "footageSource": null,
+      "visualSource": "https://memedepot.com/cdn-cgi/imagedelivery/naCPMwxXX46-hrE49eZovw/da35eb1d-42d9-40dd-af7a-3e07771cf900/width=3840",
+      "dupOf": null
     },
     {
       "id": "gym-20261211-1",
@@ -844,14 +1020,23 @@
       "why": "Shaker has rights, good escalation",
       "inspiredBy": "evergreen",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/gym/gym-20261211-1/v1.mp4",
+        "m/gym/gym-20261211-1/v1-cover.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:18:54.047Z",
+      "renderError": null,
+      "renderNote": "Pixabay clip pb133507 (1 of 20 for \"shaker bottle gym bag protein\"); music: none (add tracks to assets/audio); no FREESOUND_API_KEY",
+      "footageSource": "https://pixabay.com/videos/id-133507/",
+      "visualSource": null,
+      "dupOf": null
     },
     {
       "id": "gym-20261211-2",
@@ -881,14 +1066,22 @@
       "why": "Cold brew and banana negotiation is relatable",
       "inspiredBy": "evergreen",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/gym/gym-20261211-2/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:18:54.502Z",
+      "renderError": null,
+      "renderNote": "photo 1 of 20 for \"man staring into empty cup kitchen morning\"",
+      "footageSource": null,
+      "visualSource": "https://pixabay.com/photos/coffee-cup-mug-coffee-cup-819362/",
+      "dupOf": null
     },
     {
       "id": "gym-20261211-3",
@@ -918,14 +1111,22 @@
       "why": "Playlist loop is sharp and relatable",
       "inspiredBy": "evergreen",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/gym/gym-20261211-3/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:18:55.009Z",
+      "renderError": null,
+      "renderNote": "photo 1 of 20 for \"man headphones gym phone\"",
+      "footageSource": null,
+      "visualSource": "https://pixabay.com/photos/boy-young-phone-relaxation-spring-5207984/",
+      "dupOf": null
     },
     {
       "id": "gym-20261211-4",
@@ -962,14 +1163,28 @@
       "why": "Rest day lies are relatable",
       "inspiredBy": "evergreen",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/gym/gym-20261211-4/v1-01.jpg",
+        "m/gym/gym-20261211-4/v1-02.jpg",
+        "m/gym/gym-20261211-4/v1-03.jpg",
+        "m/gym/gym-20261211-4/v1-04.jpg",
+        "m/gym/gym-20261211-4/v1-05.jpg",
+        "m/gym/gym-20261211-4/v1-06.jpg",
+        "m/gym/gym-20261211-4/v1-07.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:18:56.925Z",
+      "renderError": null,
+      "renderNote": "photo 1 of 20 for \"man lifting dumbbells\"",
+      "footageSource": null,
+      "visualSource": "https://pixabay.com/photos/exercise-weightlifting-2728326/",
+      "dupOf": null
     },
     {
       "id": "gym-20261211-5",
@@ -999,14 +1214,22 @@
       "why": "Bass deciding reps rings true",
       "inspiredBy": "evergreen",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/gym/gym-20261211-5/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:18:57.237Z",
+      "renderError": null,
+      "renderNote": "photo 1 of 20 for \"man lifting dumbbells intense gym\"",
+      "footageSource": null,
+      "visualSource": "https://pixabay.com/photos/man-exercise-fitness-gym-dumbbells-2604149/",
+      "dupOf": null
     },
     {
       "id": "gym-20261212-1",
@@ -1039,14 +1262,23 @@
       "why": "Posting alarm from bed is a sharp dig",
       "inspiredBy": "evergreen",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/gym/gym-20261212-1/v1.mp4",
+        "m/gym/gym-20261212-1/v1-cover.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:19:05.767Z",
+      "renderError": null,
+      "renderNote": "Pixabay clip pb729 (1 of 20 for \"man alarm clock bedroom morning\"); music: none (add tracks to assets/audio); no FREESOUND_API_KEY",
+      "footageSource": "https://pixabay.com/videos/id-729/",
+      "visualSource": null,
+      "dupOf": null
     },
     {
       "id": "gym-20261212-2",
@@ -1076,14 +1308,22 @@
       "why": "Negotiating with joints is nicely phrased",
       "inspiredBy": "evergreen",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/gym/gym-20261212-2/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:19:06.297Z",
+      "renderError": null,
+      "renderNote": "photo 1 of 20 for \"man stretching shoulder gym\"",
+      "footageSource": null,
+      "visualSource": "https://pixabay.com/photos/fitness-personal-trainer-guy-black-465205/",
+      "dupOf": null
     },
     {
       "id": "gym-20261212-3",
@@ -1113,14 +1353,22 @@
       "why": "Uses 'you work in' gym slang",
       "inspiredBy": "evergreen",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/gym/gym-20261212-3/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:19:06.601Z",
+      "renderError": null,
+      "renderNote": "photo 1 of 20 for \"two men talking gym bench\"",
+      "footageSource": null,
+      "visualSource": "https://pixabay.com/photos/physiotherapy-weight-training-595529/",
+      "dupOf": null
     },
     {
       "id": "gym-20261212-4",
@@ -1150,14 +1398,22 @@
       "why": "Leg bounce hyperbole is fun",
       "inspiredBy": "data center",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/gym/gym-20261212-4/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:19:07.150Z",
+      "renderError": null,
+      "renderNote": "photo 1 of 20 for \"man sitting bench bouncing leg gym\"",
+      "footageSource": null,
+      "visualSource": "https://pixabay.com/photos/man-bench-grass-reading-alone-1853961/",
+      "dupOf": null
     },
     {
       "id": "gym-20261212-5",
@@ -1195,14 +1451,22 @@
       "why": "Stairs-after-legs joke is well worn",
       "inspiredBy": "evergreen",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/gym/gym-20261212-5/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:19:08.070Z",
+      "renderError": null,
+      "renderNote": "meme template \"Gru's Plan\"",
+      "footageSource": null,
+      "visualSource": "https://api.memegen.link/images/gru/Crush_legs_on_Monday/Feel_unstoppable/Wake_up_Wednesday/Stairs_have_filed_charges.png?width=1080",
+      "dupOf": null
     },
     {
       "id": "gym-20261213-1",
@@ -1235,14 +1499,23 @@
       "why": "Purple face versus 'light' is relatable",
       "inspiredBy": "evergreen",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/gym/gym-20261213-1/v1.mp4",
+        "m/gym/gym-20261213-1/v1-cover.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:19:19.370Z",
+      "renderError": null,
+      "renderNote": "Pixabay clip pb107635 (1 of 20 for \"muscular man deadlift heavy barbell gym\"); music: none (add tracks to assets/audio); no FREESOUND_API_KEY",
+      "footageSource": "https://pixabay.com/videos/id-107635/",
+      "visualSource": null,
+      "dupOf": null
     },
     {
       "id": "gym-20261213-2",
@@ -1278,14 +1551,22 @@
       "why": "Cute soreness line, mild punch",
       "inspiredBy": "evergreen",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/gym/gym-20261213-2/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:19:20.328Z",
+      "renderError": null,
+      "renderNote": "meme template \"Tuxedo Winnie the Pooh\"",
+      "footageSource": null,
+      "visualSource": "https://api.memegen.link/images/pooh/Saying_'I'm_sore'/'My_quads_are_in_a_growth_meeting'.png?width=1080",
+      "dupOf": null
     },
     {
       "id": "gym-20261213-3",
@@ -1315,14 +1596,22 @@
       "why": "Repeat of Denver shorts, louder not sharper",
       "inspiredBy": "denver weather",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/gym/gym-20261213-3/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:19:20.844Z",
+      "renderError": null,
+      "renderNote": "photo 1 of 20 for \"man walking snow carrying gym bag\"",
+      "footageSource": null,
+      "visualSource": "https://pixabay.com/photos/bag-book-man-fashion-pants-1868758/",
+      "dupOf": null
     },
     {
       "id": "gym-20261213-4",
@@ -1359,14 +1648,28 @@
       "why": "Pre-workout symptoms specific and funny",
       "inspiredBy": "evergreen",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/gym/gym-20261213-4/v1-01.jpg",
+        "m/gym/gym-20261213-4/v1-02.jpg",
+        "m/gym/gym-20261213-4/v1-03.jpg",
+        "m/gym/gym-20261213-4/v1-04.jpg",
+        "m/gym/gym-20261213-4/v1-05.jpg",
+        "m/gym/gym-20261213-4/v1-06.jpg",
+        "m/gym/gym-20261213-4/v1-07.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:19:23.733Z",
+      "renderError": null,
+      "renderNote": "photo 1 of 20 for \"man gym energy\"",
+      "footageSource": null,
+      "visualSource": "https://pixabay.com/photos/darkness-people-fitness-club-3183028/",
+      "dupOf": null
     },
     {
       "id": "gym-20261213-5",
@@ -1402,14 +1705,22 @@
       "why": "Ego lifting is common territory",
       "inspiredBy": "evergreen",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/gym/gym-20261213-5/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:19:24.755Z",
+      "renderError": null,
+      "renderNote": "meme template \"Woman Yelling at a Cat\"",
+      "footageSource": null,
+      "visualSource": "https://api.memegen.link/images/woman-cat/Coach:_'Drop_the_weight,_fix_your_form.'/Me:_'Add_10_more_each_side.'.png?width=1080",
+      "dupOf": null
     }
   ]
 }

@@ -33,14 +33,22 @@
       "why": "Four seasons group project, strong clean metaphor",
       "inspiredBy": "denver weather",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/shitpost/shitpost-20261207-1/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:20:48.863Z",
+      "renderError": null,
+      "renderNote": "photo 1 of 20 for \"snow over sunny mountain street\"",
+      "footageSource": null,
+      "visualSource": "https://pixabay.com/photos/the-side-of-the-road-snow-mountains-4259510/",
+      "dupOf": null
     },
     {
       "id": "shitpost-20261207-2",
@@ -73,14 +81,23 @@
       "why": "Link is crochet website, sharp specific punchline",
       "inspiredBy": "boxing tonight",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/shitpost/shitpost-20261207-2/v1.mp4",
+        "m/shitpost/shitpost-20261207-2/v1-cover.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:20:55.763Z",
+      "renderError": null,
+      "renderNote": "archive clip: \"Attitudes and Health\" (1949), original sound; music: off (film sound); no FREESOUND_API_KEY",
+      "footageSource": "https://archive.org/details/0034_Attitudes_and_Health_10_11_45_00",
+      "visualSource": null,
+      "dupOf": null
     },
     {
       "id": "shitpost-20261207-3",
@@ -118,14 +135,22 @@
       "why": "Humming warehouse hums back sunset, nice absurd image",
       "inspiredBy": "data center",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/shitpost/shitpost-20261207-3/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:20:56.942Z",
+      "renderError": null,
+      "renderNote": "meme template \"Galaxy Brain\"",
+      "footageSource": null,
+      "visualSource": "https://api.memegen.link/images/gb/Saving_photos_on_my_phone/Saving_them_to_the_cloud/The_cloud_is_a_humming_windowless_warehouse/It_hums_my_blurry_2019_sunset_back.png?width=1080",
+      "dupOf": null
     },
     {
       "id": "shitpost-20261207-4",
@@ -162,14 +187,28 @@
       "why": "Who won the lake is perfect escalation",
       "inspiredBy": "evergreen",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/shitpost/shitpost-20261207-4/v1-01.jpg",
+        "m/shitpost/shitpost-20261207-4/v1-02.jpg",
+        "m/shitpost/shitpost-20261207-4/v1-03.jpg",
+        "m/shitpost/shitpost-20261207-4/v1-04.jpg",
+        "m/shitpost/shitpost-20261207-4/v1-05.jpg",
+        "m/shitpost/shitpost-20261207-4/v1-06.jpg",
+        "m/shitpost/shitpost-20261207-4/v1-07.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:20:57.471Z",
+      "renderError": null,
+      "renderNote": "photo 1 of 20 for \"person phone dark bedroom\"",
+      "footageSource": null,
+      "visualSource": "https://pixabay.com/photos/woman-lying-down-on-the-phone-593134/",
+      "dupOf": null
     },
     {
       "id": "shitpost-20261207-5",
@@ -206,14 +245,22 @@
       "why": "Screaming lawn chair goat is a good punchline",
       "inspiredBy": "evergreen",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/shitpost/shitpost-20261207-5/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:20:58.103Z",
+      "renderError": null,
+      "renderNote": "meme template \"We Have Food at Home\"",
+      "footageSource": null,
+      "visualSource": "https://api.memegen.link/images/home/Me:_Can_we_get_a_goat~q/Mom:_We_have_a_goat_at_home./The_goat_at_home:_a_lawn_chair_that_screams_when_sat_on.png?width=1080",
+      "dupOf": null
     },
     {
       "id": "shitpost-20261208-1",
@@ -243,14 +290,22 @@
       "why": "Waiter 'dad' memory plus cohabiting werewolf works",
       "inspiredBy": "evergreen",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/shitpost/shitpost-20261208-1/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:20:58.256Z",
+      "renderError": null,
+      "renderNote": "pool image (memedepot-templates)",
+      "footageSource": null,
+      "visualSource": "https://memedepot.com/cdn-cgi/imagedelivery/naCPMwxXX46-hrE49eZovw/02319a5b-5ef5-4d57-c6e2-7a4dafe40100/width=3840",
+      "dupOf": null
     },
     {
       "id": "shitpost-20261208-2",
@@ -283,14 +338,23 @@
       "why": "I live here now suits straitjacket footage",
       "inspiredBy": "boxing tonight",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/shitpost/shitpost-20261208-2/v1.mp4",
+        "m/shitpost/shitpost-20261208-2/v1-cover.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:21:05.624Z",
+      "renderError": null,
+      "renderNote": "archive clip: \"Breath-Takers, 2\", original sound; music: off (film sound); no FREESOUND_API_KEY",
+      "footageSource": "https://archive.org/details/breath_takers_2",
+      "visualSource": null,
+      "dupOf": null
     },
     {
       "id": "shitpost-20261208-3",
@@ -320,14 +384,22 @@
       "why": "Internet going to sweat is a clean image",
       "inspiredBy": "data center",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/shitpost/shitpost-20261208-3/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:21:05.908Z",
+      "renderError": null,
+      "renderNote": "photo 1 of 20 for \"server room rows blinking lights\"",
+      "footageSource": null,
+      "visualSource": "https://pixabay.com/photos/server-space-the-server-room-dark-2160321/",
+      "dupOf": null
     },
     {
       "id": "shitpost-20261208-4",
@@ -357,14 +429,22 @@
       "why": "Ranking every door opened is oddly specific",
       "inspiredBy": "evergreen",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/shitpost/shitpost-20261208-4/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:21:06.110Z",
+      "renderError": null,
+      "renderNote": "pool image (memedepot-templates)",
+      "footageSource": null,
+      "visualSource": "https://memedepot.com/cdn-cgi/imagedelivery/naCPMwxXX46-hrE49eZovw/bb92e272-4954-4904-20af-2e9f2e1a4d00/width=3840",
+      "dupOf": null
     },
     {
       "id": "shitpost-20261208-5",
@@ -394,14 +474,22 @@
       "why": "Man ringing bell about disagreement is funny",
       "inspiredBy": "boxing tonight",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/shitpost/shitpost-20261208-5/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:21:06.410Z",
+      "renderError": null,
+      "renderNote": "photo 1 of 20 for \"empty boxing ring spotlight\"",
+      "footageSource": null,
+      "visualSource": "https://pixabay.com/photos/boxing-sport-boxing-match-athletes-62867/",
+      "dupOf": null
     },
     {
       "id": "shitpost-20261209-1",
@@ -435,14 +523,22 @@
       "why": "Sock as trophy is a sharp image",
       "inspiredBy": "boxing tonight",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/shitpost/shitpost-20261209-1/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:21:06.939Z",
+      "renderError": null,
+      "renderNote": "photo 1 of 20 for \"boxing match crowd bright lights\"; photo 1 of 20 for \"man asleep on couch\"",
+      "footageSource": null,
+      "visualSource": "https://pixabay.com/photos/boxing-sport-boxing-match-athletes-62867/",
+      "dupOf": null
     },
     {
       "id": "shitpost-20261209-2",
@@ -475,14 +571,23 @@
       "why": "Cart in field, shock footage fits",
       "inspiredBy": "evergreen",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/shitpost/shitpost-20261209-2/v1.mp4",
+        "m/shitpost/shitpost-20261209-2/v1-cover.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:21:14.065Z",
+      "renderError": null,
+      "renderNote": "archive clip: \"Design for Dreaming\" (1956), original sound; music: off (film sound); no FREESOUND_API_KEY",
+      "footageSource": "https://archive.org/details/Designfo1956",
+      "visualSource": null,
+      "dupOf": null
     },
     {
       "id": "shitpost-20261209-3",
@@ -519,14 +624,22 @@
       "why": "Starting soon since Tuesday lands well",
       "inspiredBy": "boxing tonight",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/shitpost/shitpost-20261209-3/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:21:14.930Z",
+      "renderError": null,
+      "renderNote": "meme template \"Panik Kalm Panik\"",
+      "footageSource": null,
+      "visualSource": "https://api.memegen.link/images/panik-kalm-panik/Boxing_starts_in_10_minutes/Stream_says_'starting_soon'/It_has_said_that_since_Tuesday.png?width=1080",
+      "dupOf": null
     },
     {
       "id": "shitpost-20261209-4",
@@ -563,14 +676,28 @@
       "why": "Intern holding moon flashlight is great",
       "inspiredBy": "evergreen",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/shitpost/shitpost-20261209-4/v1-01.jpg",
+        "m/shitpost/shitpost-20261209-4/v1-02.jpg",
+        "m/shitpost/shitpost-20261209-4/v1-03.jpg",
+        "m/shitpost/shitpost-20261209-4/v1-04.jpg",
+        "m/shitpost/shitpost-20261209-4/v1-05.jpg",
+        "m/shitpost/shitpost-20261209-4/v1-06.jpg",
+        "m/shitpost/shitpost-20261209-4/v1-07.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:21:17.382Z",
+      "renderError": null,
+      "renderNote": "photo 1 of 20 for \"raccoon night trash\"",
+      "footageSource": null,
+      "visualSource": "https://pixabay.com/photos/disposal-dump-garbage-junk-1846033/",
+      "dupOf": null
     },
     {
       "id": "shitpost-20261209-5",
@@ -607,14 +734,22 @@
       "why": "Two cats, one hallway boxing is good",
       "inspiredBy": "boxing tonight",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/shitpost/shitpost-20261209-5/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:21:17.997Z",
+      "renderError": null,
+      "renderNote": "meme template \"We Have Food at Home\"",
+      "footageSource": null,
+      "visualSource": "https://api.memegen.link/images/home/Me:_Can_we_go_to_the_big_fight~q/Mom:_We_have_boxing_at_home./Two_cats,_one_hallway,_3_AM,_no_referee.png?width=1080",
+      "dupOf": null
     },
     {
       "id": "shitpost-20261210-1",
@@ -644,14 +779,22 @@
       "why": "'You too' to waiter, painfully specific cringe",
       "inspiredBy": "evergreen",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/shitpost/shitpost-20261210-1/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:21:18.146Z",
+      "renderError": null,
+      "renderNote": "pool image (memedepot-templates)",
+      "footageSource": null,
+      "visualSource": "https://memedepot.com/cdn-cgi/imagedelivery/naCPMwxXX46-hrE49eZovw/a9a745ae-7634-4fb4-f9cd-3f907ab44500/width=3840",
+      "dupOf": null
     },
     {
       "id": "shitpost-20261210-2",
@@ -684,14 +827,23 @@
       "why": "Man suspended over choices, great footage match",
       "inspiredBy": "evergreen",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/shitpost/shitpost-20261210-2/v1.mp4",
+        "m/shitpost/shitpost-20261210-2/v1-cover.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:21:25.364Z",
+      "renderError": null,
+      "renderNote": "archive clip: \"Breath-Takers, 2\", original sound; music: off (film sound); no FREESOUND_API_KEY",
+      "footageSource": "https://archive.org/details/breath_takers_2",
+      "visualSource": null,
+      "dupOf": null
     },
     {
       "id": "shitpost-20261210-3",
@@ -721,14 +873,22 @@
       "why": "They don't know selfies in data center is clever",
       "inspiredBy": "data center",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/shitpost/shitpost-20261210-3/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:21:25.517Z",
+      "renderError": null,
+      "renderNote": "pool image (memedepot-templates)",
+      "footageSource": null,
+      "visualSource": "https://memedepot.com/cdn-cgi/imagedelivery/naCPMwxXX46-hrE49eZovw/89a69a6a-db75-43c1-99b2-2fcd96e7ad00/width=3840",
+      "dupOf": null
     },
     {
       "id": "shitpost-20261210-4",
@@ -758,14 +918,22 @@
       "why": "Goose arriving faster is solid absurd logic",
       "inspiredBy": "data center",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/shitpost/shitpost-20261210-4/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:21:25.709Z",
+      "renderError": null,
+      "renderNote": "pool image (memedepot-templates)",
+      "footageSource": null,
+      "visualSource": "https://memedepot.com/cdn-cgi/imagedelivery/naCPMwxXX46-hrE49eZovw/bc989471-6040-44d1-a3bd-e0e7ed9c6000/width=3840",
+      "dupOf": null
     },
     {
       "id": "shitpost-20261210-5",
@@ -795,14 +963,22 @@
       "why": "Neither will open screenshots is relatable, funny",
       "inspiredBy": "data center",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/shitpost/shitpost-20261210-5/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:21:25.904Z",
+      "renderError": null,
+      "renderNote": "pool image (memedepot-templates)",
+      "footageSource": null,
+      "visualSource": "https://memedepot.com/cdn-cgi/imagedelivery/naCPMwxXX46-hrE49eZovw/406f4995-90f8-4936-8f5e-3c04bb63d900/width=3840",
+      "dupOf": null
     },
     {
       "id": "shitpost-20261211-1",
@@ -832,14 +1008,22 @@
       "why": "Standing straight in kitchen is oddly specific",
       "inspiredBy": "boxing tonight",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/shitpost/shitpost-20261211-1/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:21:26.212Z",
+      "renderError": null,
+      "renderNote": "photo 1 of 20 for \"boxing ring bell close up\"",
+      "footageSource": null,
+      "visualSource": "https://pixabay.com/photos/boxing-sport-boxing-match-athletes-62867/",
+      "dupOf": null
     },
     {
       "id": "shitpost-20261211-2",
@@ -872,14 +1056,23 @@
       "why": "Early bed collapse on floor, good match",
       "inspiredBy": "evergreen",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/shitpost/shitpost-20261211-2/v1.mp4",
+        "m/shitpost/shitpost-20261211-2/v1-cover.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:21:33.344Z",
+      "renderError": null,
+      "renderNote": "archive clip: \"Design for Dreaming\" (1956), original sound; music: off (film sound); no FREESOUND_API_KEY",
+      "footageSource": "https://archive.org/details/Designfo1956",
+      "visualSource": null,
+      "dupOf": null
     },
     {
       "id": "shitpost-20261211-3",
@@ -909,14 +1102,22 @@
       "why": "Back, over, fourth escalates nicely",
       "inspiredBy": "manchester united standings",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/shitpost/shitpost-20261211-3/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:21:33.878Z",
+      "renderError": null,
+      "renderNote": "photo 1 of 20 for \"man staring at phone in bed morning\"",
+      "footageSource": null,
+      "visualSource": "https://pixabay.com/photos/legs-breakfast-bed-breakfast-in-bed-1867769/",
+      "dupOf": null
     },
     {
       "id": "shitpost-20261211-4",
@@ -953,14 +1154,28 @@
       "why": "Goat review not a threat, strong voice",
       "inspiredBy": "evergreen",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/shitpost/shitpost-20261211-4/v1-01.jpg",
+        "m/shitpost/shitpost-20261211-4/v1-02.jpg",
+        "m/shitpost/shitpost-20261211-4/v1-03.jpg",
+        "m/shitpost/shitpost-20261211-4/v1-04.jpg",
+        "m/shitpost/shitpost-20261211-4/v1-05.jpg",
+        "m/shitpost/shitpost-20261211-4/v1-06.jpg",
+        "m/shitpost/shitpost-20261211-4/v1-07.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:21:36.313Z",
+      "renderError": null,
+      "renderNote": "photo 1 of 20 for \"goat staring close up\"",
+      "footageSource": null,
+      "visualSource": "https://pixabay.com/photos/irish-goat-goat-animal-7429437/",
+      "dupOf": null
     },
     {
       "id": "shitpost-20261211-5",
@@ -997,14 +1212,22 @@
       "why": "Denver weather joke, familiar template, decent specificity",
       "inspiredBy": "denver weather",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/shitpost/shitpost-20261211-5/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:21:37.156Z",
+      "renderError": null,
+      "renderNote": "meme template \"Panik Kalm Panik\"",
+      "footageSource": null,
+      "visualSource": "https://api.memegen.link/images/panik-kalm-panik/Denver_forecast:_64_and_sunny/Leave_the_coat_at_home/Snow._Sideways._3_PM..png?width=1080",
+      "dupOf": null
     },
     {
       "id": "shitpost-20261212-1",
@@ -1034,14 +1257,22 @@
       "why": "Goose silent chase, puffy jacket decent specificity",
       "inspiredBy": "evergreen",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/shitpost/shitpost-20261212-1/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:21:37.610Z",
+      "renderError": null,
+      "renderNote": "photo 1 of 20 for \"funny animal staring camera\"",
+      "footageSource": null,
+      "visualSource": "https://pixabay.com/photos/photographer-frog-photo-shoot-fun-1080016/",
+      "dupOf": null
     },
     {
       "id": "shitpost-20261212-2",
@@ -1074,14 +1305,23 @@
       "why": "Pigeon checking internet is okay, charming",
       "inspiredBy": "data center",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/shitpost/shitpost-20261212-2/v1.mp4",
+        "m/shitpost/shitpost-20261212-2/v1-cover.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:21:46.701Z",
+      "renderError": null,
+      "renderNote": "Pixabay clip pb44380 (1 of 20 for \"pigeon walking city street\"); music: none (add tracks to assets/audio); no FREESOUND_API_KEY",
+      "footageSource": "https://pixabay.com/videos/id-44380/",
+      "visualSource": null,
+      "dupOf": null
     },
     {
       "id": "shitpost-20261212-3",
@@ -1117,14 +1357,22 @@
       "why": "Spongebob mock relatable, but generic sleep joke",
       "inspiredBy": "boxing tonight",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/shitpost/shitpost-20261212-3/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:21:47.553Z",
+      "renderError": null,
+      "renderNote": "meme template \"Mocking Spongebob\"",
+      "footageSource": null,
+      "visualSource": "https://api.memegen.link/images/spongebob/Me:_I'll_sleep_after_one_round/Me:_oNe_rOuNd._iT's_rOuNd_NiNe..png?width=1080",
+      "dupOf": null
     },
     {
       "id": "shitpost-20261212-4",
@@ -1154,14 +1402,22 @@
       "why": "Finders keepers chair is fine, slightly flat",
       "inspiredBy": "evergreen",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/shitpost/shitpost-20261212-4/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:21:47.712Z",
+      "renderError": null,
+      "renderNote": "pool image (memedepot-templates)",
+      "footageSource": null,
+      "visualSource": "https://memedepot.com/cdn-cgi/imagedelivery/naCPMwxXX46-hrE49eZovw/b7da0496-099a-435b-8cbd-bb456b52d200/width=3840",
+      "dupOf": null
     },
     {
       "id": "shitpost-20261212-5",
@@ -1197,14 +1453,22 @@
       "why": "Cat wall monitoring is well-worn territory",
       "inspiredBy": "evergreen",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/shitpost/shitpost-20261212-5/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:21:48.697Z",
+      "renderError": null,
+      "renderNote": "meme template \"Woman Yelling at a Cat\"",
+      "footageSource": null,
+      "visualSource": "https://api.memegen.link/images/woman-cat/IT'S_3_AM._WHY_ARE_YOU_STARING_AT_THE_WALL/I_AM_MONITORING_THE_WALL.png?width=1080",
+      "dupOf": null
     },
     {
       "id": "shitpost-20261213-1",
@@ -1234,14 +1498,22 @@
       "why": "Round 3 'best part' is relatable, niche",
       "inspiredBy": "boxing tonight",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/shitpost/shitpost-20261213-1/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:21:48.724Z",
+      "renderError": null,
+      "renderNote": "archive still: \"Case of Spring Fever, A\" (1940)",
+      "footageSource": null,
+      "visualSource": "https://archive.org/details/CaseofSp1940",
+      "dupOf": null
     },
     {
       "id": "shitpost-20261213-2",
@@ -1274,14 +1546,23 @@
       "why": "Witnessing the silence is oddly poetic",
       "inspiredBy": "bank of america stadium",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/shitpost/shitpost-20261213-2/v1.mp4",
+        "m/shitpost/shitpost-20261213-2/v1-cover.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:21:58.252Z",
+      "renderError": null,
+      "renderNote": "Pixabay clip pb2709 (1 of 20 for \"empty stadium seats night\"); music: none (add tracks to assets/audio); no FREESOUND_API_KEY",
+      "footageSource": "https://pixabay.com/videos/id-2709/",
+      "visualSource": null,
+      "dupOf": null
     },
     {
       "id": "shitpost-20261213-3",
@@ -1311,14 +1592,22 @@
       "why": "Unstoppable sunset growth is okay, system format",
       "inspiredBy": "data center",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/shitpost/shitpost-20261213-3/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:21:58.736Z",
+      "renderError": null,
+      "renderNote": "photo 1 of 20 for \"data center aisle servers\"",
+      "footageSource": null,
+      "visualSource": "https://pixabay.com/photos/glass-reflection-lights-door-stock-2588137/",
+      "dupOf": null
     },
     {
       "id": "shitpost-20261213-4",
@@ -1355,14 +1644,28 @@
       "why": "Cart standing like waiting for bus lands",
       "inspiredBy": "evergreen",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/shitpost/shitpost-20261213-4/v1-01.jpg",
+        "m/shitpost/shitpost-20261213-4/v1-02.jpg",
+        "m/shitpost/shitpost-20261213-4/v1-03.jpg",
+        "m/shitpost/shitpost-20261213-4/v1-04.jpg",
+        "m/shitpost/shitpost-20261213-4/v1-05.jpg",
+        "m/shitpost/shitpost-20261213-4/v1-06.jpg",
+        "m/shitpost/shitpost-20261213-4/v1-07.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:22:01.194Z",
+      "renderError": null,
+      "renderNote": "photo 1 of 20 for \"abandoned shopping cart field\"",
+      "footageSource": null,
+      "visualSource": "https://pixabay.com/photos/basket-tartan-playground-shopping-1635599/",
+      "dupOf": null
     },
     {
       "id": "shitpost-20261213-5",
@@ -1396,14 +1699,22 @@
       "why": "Hail the size of opinions has bite",
       "inspiredBy": "denver weather",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/shitpost/shitpost-20261213-5/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-05T16:22:02.511Z",
+      "renderError": null,
+      "renderNote": "photo 1 of 20 for \"man in shorts sunny street\"; photo 1 of 20 for \"hail storm car windshield\"",
+      "footageSource": null,
+      "visualSource": "https://pixabay.com/photos/senior-elderly-people-couple-3336451/",
+      "dupOf": null
     }
   ]
 }
