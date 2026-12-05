@@ -167,7 +167,9 @@
       "fit": 8,
       "person": "none",
       "status": "new",
-      "uses": {},
+      "uses": {
+        "money": "2026-12-05T16:13:34.506Z"
+      },
       "addedAt": "2026-11-20T15:26:33.007Z"
     },
     {
@@ -1093,7 +1095,9 @@
       "fit": 7,
       "person": "none",
       "status": "new",
-      "uses": {},
+      "uses": {
+        "shitpost": "2026-12-05T16:16:40.461Z"
+      },
       "addedAt": "2026-11-20T15:27:15.589Z"
     },
     {
@@ -1212,7 +1216,9 @@
       "fit": 7,
       "person": "none",
       "status": "new",
-      "uses": {},
+      "uses": {
+        "shitpost": "2026-12-05T16:16:40.461Z"
+      },
       "addedAt": "2026-11-20T15:27:15.589Z"
     },
     {
@@ -1446,7 +1452,9 @@
       "fit": 7,
       "person": "none",
       "status": "new",
-      "uses": {},
+      "uses": {
+        "shitpost": "2026-12-05T16:16:40.461Z"
+      },
       "addedAt": "2026-11-20T15:27:30.781Z"
     },
     {
@@ -1626,7 +1634,9 @@
       "fit": 7,
       "person": "none",
       "status": "new",
-      "uses": {},
+      "uses": {
+        "money": "2026-12-05T16:13:34.506Z"
+      },
       "addedAt": "2026-11-20T15:27:30.782Z"
     },
     {
@@ -1865,7 +1875,9 @@
       "fit": 7,
       "person": "none",
       "status": "new",
-      "uses": {},
+      "uses": {
+        "shitpost": "2026-12-05T16:16:40.461Z"
+      },
       "addedAt": "2026-11-20T15:27:53.383Z"
     },
     {
@@ -1956,7 +1968,9 @@
       "fit": 7,
       "person": "none",
       "status": "new",
-      "uses": {},
+      "uses": {
+        "money": "2026-12-05T16:13:34.506Z"
+      },
       "addedAt": "2026-11-20T15:27:53.384Z"
     },
     {
@@ -2049,7 +2063,9 @@
       "fit": 9,
       "person": "none",
       "status": "new",
-      "uses": {},
+      "uses": {
+        "anime": "2026-12-05T16:09:58.762Z"
+      },
       "addedAt": "2026-11-20T15:27:53.384Z"
     },
     {
@@ -2141,7 +2157,9 @@
       "fit": 8,
       "person": "none",
       "status": "new",
-      "uses": {},
+      "uses": {
+        "money": "2026-12-05T16:13:34.506Z"
+      },
       "addedAt": "2026-11-20T15:27:53.384Z"
     },
     {
@@ -2818,7 +2836,9 @@
       "fit": 8,
       "person": "none",
       "status": "new",
-      "uses": {},
+      "uses": {
+        "anime": "2026-12-05T16:09:58.762Z"
+      },
       "addedAt": "2026-11-20T15:28:23.698Z"
     },
     {
@@ -3320,7 +3340,9 @@
       "fit": 8,
       "person": "none",
       "status": "new",
-      "uses": {},
+      "uses": {
+        "money": "2026-12-05T16:13:34.506Z"
+      },
       "addedAt": "2026-11-20T15:28:39.794Z"
     },
     {
@@ -3758,7 +3780,9 @@
       "fit": 8,
       "person": "none",
       "status": "new",
-      "uses": {},
+      "uses": {
+        "shitpost": "2026-12-05T16:16:40.461Z"
+      },
       "addedAt": "2026-11-20T15:28:54.652Z"
     },
     {
@@ -4109,7 +4133,9 @@
       "fit": 8,
       "person": "none",
       "status": "new",
-      "uses": {},
+      "uses": {
+        "shitpost": "2026-12-05T16:16:40.461Z"
+      },
       "addedAt": "2026-11-20T15:29:19.086Z"
     },
     {
@@ -5586,7 +5612,9 @@
       "fit": 9,
       "person": "public",
       "status": "new",
-      "uses": {},
+      "uses": {
+        "anime": "2026-12-05T16:09:58.762Z"
+      },
       "addedAt": "2026-11-20T15:29:50.164Z"
     },
     {
@@ -5824,7 +5852,9 @@
       "fit": 9,
       "person": "public",
       "status": "new",
-      "uses": {},
+      "uses": {
+        "anime": "2026-12-05T16:09:58.762Z"
+      },
       "addedAt": "2026-11-20T15:30:05.247Z"
     },
     {
@@ -6298,7 +6328,9 @@
       "fit": 8,
       "person": "public",
       "status": "new",
-      "uses": {},
+      "uses": {
+        "money": "2026-12-05T16:13:34.506Z"
+      },
       "addedAt": "2026-11-20T15:30:20.053Z"
     },
     {
@@ -7290,7 +7322,9 @@
       "fit": 8,
       "person": "none",
       "status": "new",
-      "uses": {},
+      "uses": {
+        "anime": "2026-12-05T16:09:58.762Z"
+      },
       "addedAt": "2026-11-20T15:30:49.899Z"
     },
     {
@@ -7640,7 +7674,9 @@
       "fit": 8,
       "person": "public",
       "status": "new",
-      "uses": {},
+      "uses": {
+        "gym": "2026-12-05T16:05:40.209Z"
+      },
       "addedAt": "2026-11-20T15:31:04.402Z"
     },
     {
@@ -7729,7 +7765,9 @@
       "fit": 8,
       "person": "none",
       "status": "new",
-      "uses": {},
+      "uses": {
+        "shitpost": "2026-12-05T16:16:40.461Z"
+      },
       "addedAt": "2026-11-20T15:31:23.787Z"
     },
     {
