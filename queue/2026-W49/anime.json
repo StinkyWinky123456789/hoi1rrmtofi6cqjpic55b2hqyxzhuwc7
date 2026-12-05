@@ -1212,7 +1212,7 @@
       "score": 5,
       "why": "Comma-shaped melt is good, duplicated line",
       "inspiredBy": "Cyber Monday",
-      "status": "pending",
+      "status": "missed",
       "needsRender": false,
       "renderVersion": 1,
       "approvedVersion": null,
@@ -1220,7 +1220,7 @@
         "m/anime/anime-20261204-5/v1-feed.jpg"
       ],
       "attempts": 0,
-      "lastError": null,
+      "lastError": "not approved within 12h of its slot",
       "igMediaId": null,
       "postedAt": null,
       "renderedAt": "2026-11-28T16:26:51.252Z",
