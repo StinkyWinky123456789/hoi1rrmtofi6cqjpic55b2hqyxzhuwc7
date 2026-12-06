@@ -1442,7 +1442,7 @@
       "score": 5,
       "why": "Portfolio refresh joke is common",
       "inspiredBy": "evergreen",
-      "status": "pending",
+      "status": "missed",
       "needsRender": false,
       "renderVersion": 1,
       "approvedVersion": null,
@@ -1450,7 +1450,7 @@
         "m/money/money-20261205-5/v1-feed.jpg"
       ],
       "attempts": 0,
-      "lastError": null,
+      "lastError": "not approved within 12h of its slot",
       "igMediaId": null,
       "postedAt": null,
       "renderedAt": "2026-11-28T16:29:38.161Z",
