@@ -1390,7 +1390,7 @@
       "score": 6,
       "why": "Good line, no real format",
       "inspiredBy": "evergreen",
-      "status": "pending",
+      "status": "missed",
       "needsRender": false,
       "renderVersion": 1,
       "approvedVersion": null,
@@ -1399,7 +1399,7 @@
         "m/money/money-20261205-4/v1-cover.jpg"
       ],
       "attempts": 0,
-      "lastError": null,
+      "lastError": "not approved within 12h of its slot",
       "igMediaId": null,
       "postedAt": null,
       "renderedAt": "2026-11-28T16:29:37.628Z",
