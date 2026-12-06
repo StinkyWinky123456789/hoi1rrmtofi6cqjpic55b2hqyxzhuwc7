@@ -1309,7 +1309,7 @@
       "score": 5,
       "why": "Renamed group chat is decent",
       "inspiredBy": "episodes airing this week",
-      "status": "pending",
+      "status": "missed",
       "needsRender": false,
       "renderVersion": 1,
       "approvedVersion": null,
@@ -1317,7 +1317,7 @@
         "m/anime/anime-20261205-2/v1-feed.jpg"
       ],
       "attempts": 0,
-      "lastError": null,
+      "lastError": "not approved within 12h of its slot",
       "igMediaId": null,
       "postedAt": null,
       "renderedAt": "2026-11-28T16:26:51.822Z",

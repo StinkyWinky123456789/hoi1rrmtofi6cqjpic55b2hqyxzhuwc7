@@ -1342,7 +1342,7 @@
       "score": 5,
       "why": "Clown makeup chart fits, but familiar",
       "inspiredBy": "S&P 500 up 1.6%",
-      "status": "pending",
+      "status": "missed",
       "needsRender": false,
       "renderVersion": 1,
       "approvedVersion": null,
@@ -1350,7 +1350,7 @@
         "m/money/money-20261205-3/v1-feed.jpg"
       ],
       "attempts": 0,
-      "lastError": null,
+      "lastError": "not approved within 12h of its slot",
       "igMediaId": null,
       "postedAt": null,
       "renderedAt": "2026-11-28T16:29:28.102Z",
