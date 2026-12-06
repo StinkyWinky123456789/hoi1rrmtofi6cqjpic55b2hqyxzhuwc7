@@ -1387,7 +1387,7 @@
       "score": 5,
       "why": "Box accepting its fate is decent",
       "inspiredBy": "Cyber Monday",
-      "status": "pending",
+      "status": "missed",
       "needsRender": false,
       "renderVersion": 1,
       "approvedVersion": null,
@@ -1395,7 +1395,7 @@
         "m/shitpost/shitpost-20261205-4/v1-feed.jpg"
       ],
       "attempts": 0,
-      "lastError": null,
+      "lastError": "not approved within 12h of its slot",
       "igMediaId": null,
       "postedAt": null,
       "renderedAt": "2026-11-28T16:31:00.644Z",
