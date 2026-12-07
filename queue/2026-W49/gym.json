@@ -1652,7 +1652,7 @@
       "score": 6,
       "why": "Good doorframe rumor line, seasonal, relatable",
       "inspiredBy": "Cyber Monday",
-      "status": "pending",
+      "status": "missed",
       "needsRender": false,
       "renderVersion": 1,
       "approvedVersion": null,
@@ -1666,7 +1666,7 @@
         "m/gym/gym-20261206-4/v1-07.jpg"
       ],
       "attempts": 0,
-      "lastError": null,
+      "lastError": "not approved within 12h of its slot",
       "igMediaId": null,
       "postedAt": null,
       "renderedAt": "2026-11-28T16:28:31.542Z",
