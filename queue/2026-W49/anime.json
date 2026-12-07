@@ -1551,7 +1551,7 @@
       "score": 7,
       "why": "Season stages, accurate and escalating",
       "inspiredBy": "seasonal anime",
-      "status": "pending",
+      "status": "missed",
       "needsRender": false,
       "renderVersion": 1,
       "approvedVersion": null,
@@ -1565,7 +1565,7 @@
         "m/anime/anime-20261206-2/v1-07.jpg"
       ],
       "attempts": 0,
-      "lastError": null,
+      "lastError": "not approved within 12h of its slot",
       "igMediaId": null,
       "postedAt": null,
       "renderedAt": "2026-11-28T16:27:03.804Z",
