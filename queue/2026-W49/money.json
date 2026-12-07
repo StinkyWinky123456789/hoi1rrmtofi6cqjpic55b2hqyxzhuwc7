@@ -1487,7 +1487,7 @@
       "score": 5,
       "why": "'It was always vibes' decent, common",
       "inspiredBy": "Nasdaq up 2.3%",
-      "status": "pending",
+      "status": "missed",
       "needsRender": false,
       "renderVersion": 1,
       "approvedVersion": null,
@@ -1495,7 +1495,7 @@
         "m/money/money-20261206-1/v1-feed.jpg"
       ],
       "attempts": 0,
-      "lastError": null,
+      "lastError": "not approved within 12h of its slot",
       "igMediaId": null,
       "postedAt": null,
       "renderedAt": "2026-11-28T16:29:38.218Z",
