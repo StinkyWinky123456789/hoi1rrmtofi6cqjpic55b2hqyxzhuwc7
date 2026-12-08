@@ -32,7 +32,7 @@
       "score": 7,
       "why": "Four seasons group project, strong clean metaphor",
       "inspiredBy": "denver weather",
-      "status": "pending",
+      "status": "missed",
       "needsRender": false,
       "renderVersion": 1,
       "approvedVersion": null,
@@ -40,7 +40,7 @@
         "m/shitpost/shitpost-20261207-1/v1-feed.jpg"
       ],
       "attempts": 0,
-      "lastError": null,
+      "lastError": "not approved within 12h of its slot",
       "igMediaId": null,
       "postedAt": null,
       "renderedAt": "2026-12-05T16:20:48.863Z",
