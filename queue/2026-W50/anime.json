@@ -40,7 +40,7 @@
       "score": 7,
       "why": "Specific escalation, forge system detail lands",
       "inspiredBy": "Trending anime: Overgeared",
-      "status": "pending",
+      "status": "missed",
       "needsRender": false,
       "renderVersion": 1,
       "approvedVersion": null,
@@ -48,7 +48,7 @@
         "m/anime/anime-20261207-1/v1-feed.jpg"
       ],
       "attempts": 0,
-      "lastError": null,
+      "lastError": "not approved within 12h of its slot",
       "igMediaId": null,
       "postedAt": null,
       "renderedAt": "2026-12-05T16:16:44.582Z",
