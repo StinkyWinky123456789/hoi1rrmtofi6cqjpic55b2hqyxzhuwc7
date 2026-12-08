@@ -237,7 +237,7 @@
       "score": 7,
       "why": "LinkedIn cheat skills is funny and specific",
       "inspiredBy": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life episode 10",
-      "status": "pending",
+      "status": "missed",
       "needsRender": false,
       "renderVersion": 1,
       "approvedVersion": null,
@@ -245,7 +245,7 @@
         "m/anime/anime-20261207-5/v1-feed.jpg"
       ],
       "attempts": 0,
-      "lastError": null,
+      "lastError": "not approved within 12h of its slot",
       "igMediaId": null,
       "postedAt": null,
       "renderedAt": "2026-12-05T16:16:55.413Z",
