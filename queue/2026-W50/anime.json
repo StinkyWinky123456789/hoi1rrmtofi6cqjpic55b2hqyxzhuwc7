@@ -143,7 +143,7 @@
       "score": 7,
       "why": "Steel Ball Run horse race understatement is sharp",
       "inspiredBy": "Trending anime: STEEL BALL RUN JoJo's Bizarre Adventure",
-      "status": "pending",
+      "status": "missed",
       "needsRender": false,
       "renderVersion": 1,
       "approvedVersion": null,
@@ -151,7 +151,7 @@
         "m/anime/anime-20261207-3/v1-feed.jpg"
       ],
       "attempts": 0,
-      "lastError": null,
+      "lastError": "not approved within 12h of its slot",
       "igMediaId": null,
       "postedAt": null,
       "renderedAt": "2026-12-05T16:16:47.348Z",
