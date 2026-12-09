@@ -327,7 +327,7 @@
       "score": 7,
       "why": "Fridge poison-naming is vivid and specific",
       "inspiredBy": "The Apothecary Diaries: The Late Lady's Treasure episode 1",
-      "status": "pending",
+      "status": "missed",
       "needsRender": false,
       "renderVersion": 1,
       "approvedVersion": null,
@@ -335,7 +335,7 @@
         "m/anime/anime-20261208-2/v1-feed.jpg"
       ],
       "attempts": 0,
-      "lastError": null,
+      "lastError": "not approved within 12h of its slot",
       "igMediaId": null,
       "postedAt": null,
       "renderedAt": "2026-12-05T16:16:56.176Z",
