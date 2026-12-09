@@ -329,7 +329,7 @@
       "score": 6,
       "why": "Pokémon ignore gag fits credit cards",
       "inspiredBy": "evergreen",
-      "status": "pending",
+      "status": "missed",
       "needsRender": false,
       "renderVersion": 1,
       "approvedVersion": null,
@@ -337,7 +337,7 @@
         "m/money/money-20261208-2/v1-feed.jpg"
       ],
       "attempts": 0,
-      "lastError": null,
+      "lastError": "not approved within 12h of its slot",
       "igMediaId": null,
       "postedAt": null,
       "renderedAt": "2026-12-05T16:19:36.221Z",

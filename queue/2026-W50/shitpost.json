@@ -337,7 +337,7 @@
       "score": 6,
       "why": "I live here now suits straitjacket footage",
       "inspiredBy": "boxing tonight",
-      "status": "pending",
+      "status": "missed",
       "needsRender": false,
       "renderVersion": 1,
       "approvedVersion": null,
@@ -346,7 +346,7 @@
         "m/shitpost/shitpost-20261208-2/v1-cover.jpg"
       ],
       "attempts": 0,
-      "lastError": null,
+      "lastError": "not approved within 12h of its slot",
       "igMediaId": null,
       "postedAt": null,
       "renderedAt": "2026-12-05T16:21:05.624Z",

@@ -282,7 +282,7 @@
       "score": 7,
       "why": "Manhwa readers' pain, strong cackle fit",
       "inspiredBy": "seasonal anime adaptation",
-      "status": "pending",
+      "status": "missed",
       "needsRender": false,
       "renderVersion": 1,
       "approvedVersion": null,
@@ -290,7 +290,7 @@
         "m/anime/anime-20261208-1/v1-feed.jpg"
       ],
       "attempts": 0,
-      "lastError": null,
+      "lastError": "not approved within 12h of its slot",
       "igMediaId": null,
       "postedAt": null,
       "renderedAt": "2026-12-05T16:16:55.624Z",
