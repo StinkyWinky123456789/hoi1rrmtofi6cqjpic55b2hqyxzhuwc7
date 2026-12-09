@@ -486,7 +486,7 @@
       "score": 6,
       "why": "Shadowboxing the fridge is funny and visual",
       "inspiredBy": "boxing tonight",
-      "status": "pending",
+      "status": "missed",
       "needsRender": false,
       "renderVersion": 1,
       "approvedVersion": null,
@@ -494,7 +494,7 @@
         "m/gym/gym-20261208-5/v1-feed.jpg"
       ],
       "attempts": 0,
-      "lastError": null,
+      "lastError": "not approved within 12h of its slot",
       "igMediaId": null,
       "postedAt": null,
       "renderedAt": "2026-12-05T16:18:24.811Z",
