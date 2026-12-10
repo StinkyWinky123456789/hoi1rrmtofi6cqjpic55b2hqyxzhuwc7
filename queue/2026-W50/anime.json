@@ -719,7 +719,7 @@
       "score": 6,
       "why": "Flashback before fight, true but familiar",
       "inspiredBy": "boxing tonight",
-      "status": "pending",
+      "status": "missed",
       "needsRender": false,
       "renderVersion": 1,
       "approvedVersion": null,
@@ -727,7 +727,7 @@
         "m/anime/anime-20261209-5/v1-feed.jpg"
       ],
       "attempts": 0,
-      "lastError": null,
+      "lastError": "not approved within 12h of its slot",
       "igMediaId": null,
       "postedAt": null,
       "renderedAt": "2026-12-05T16:17:16.152Z",
