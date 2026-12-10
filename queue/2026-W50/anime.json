@@ -673,7 +673,7 @@
       "score": 6,
       "why": "Cold coffee disgust, chapter number sells it",
       "inspiredBy": "manhwa at 3 AM",
-      "status": "pending",
+      "status": "missed",
       "needsRender": false,
       "renderVersion": 1,
       "approvedVersion": null,
@@ -682,7 +682,7 @@
         "m/anime/anime-20261209-4/v1-cover.jpg"
       ],
       "attempts": 0,
-      "lastError": null,
+      "lastError": "not approved within 12h of its slot",
       "igMediaId": null,
       "postedAt": null,
       "renderedAt": "2026-12-05T16:17:15.549Z",
