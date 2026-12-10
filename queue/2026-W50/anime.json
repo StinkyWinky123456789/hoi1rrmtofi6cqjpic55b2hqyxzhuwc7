@@ -625,7 +625,7 @@
       "score": 6,
       "why": "Fresh twist on manhwa regression trope",
       "inspiredBy": "evergreen",
-      "status": "pending",
+      "status": "missed",
       "needsRender": false,
       "renderVersion": 1,
       "approvedVersion": null,
@@ -633,7 +633,7 @@
         "m/anime/anime-20261209-3/v1-feed.jpg"
       ],
       "attempts": 0,
-      "lastError": null,
+      "lastError": "not approved within 12h of its slot",
       "igMediaId": null,
       "postedAt": null,
       "renderedAt": "2026-12-05T16:17:08.510Z",
