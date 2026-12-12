@@ -39,14 +39,22 @@
       "why": "Sharp manhwa-versus-anime purist niche",
       "inspiredBy": "seasonal anime",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/anime/anime-20261214-1/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-12T16:41:46.470Z",
+      "renderError": null,
+      "renderNote": "meme template \"Condescending Wonka\"",
+      "footageSource": null,
+      "visualSource": "https://api.memegen.link/images/wonka/Oh,_you_read_the_manhwa_first~q/Please_tell_me_about_the_changed_hairstyle.png?width=1080",
+      "dupOf": null
     },
     {
       "id": "anime-20261214-2",
@@ -83,14 +91,28 @@
       "why": "Mobile game ad ending escalates well",
       "inspiredBy": "reading manhwa at 3 AM",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/anime/anime-20261214-2/v1-01.jpg",
+        "m/anime/anime-20261214-2/v1-02.jpg",
+        "m/anime/anime-20261214-2/v1-03.jpg",
+        "m/anime/anime-20261214-2/v1-04.jpg",
+        "m/anime/anime-20261214-2/v1-05.jpg",
+        "m/anime/anime-20261214-2/v1-06.jpg",
+        "m/anime/anime-20261214-2/v1-07.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-12T16:41:48.631Z",
+      "renderError": null,
+      "renderNote": "photo 1 of 20 for \"person phone dark bed\"",
+      "footageSource": null,
+      "visualSource": "https://pixabay.com/photos/woman-lying-down-on-the-phone-593134/",
+      "dupOf": "anime-20261209-2"
     },
     {
       "id": "anime-20261214-3",
@@ -120,14 +142,22 @@
       "why": "Cooking show punchline, very DM-able",
       "inspiredBy": "Christmas Eve",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/anime/anime-20261214-3/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-12T16:41:49.013Z",
+      "renderError": null,
+      "renderNote": "photo 1 of 20 for \"family christmas dinner table awkward\"",
+      "footageSource": null,
+      "visualSource": "https://pixabay.com/photos/xmas-christmas-fondue-eating-7677696/",
+      "dupOf": null
     },
     {
       "id": "anime-20261214-4",
@@ -160,14 +190,23 @@
       "why": "Coin-wait paywall is painfully accurate",
       "inspiredBy": "reading manhwa at 3 AM",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/anime/anime-20261214-4/v1.mp4",
+        "m/anime/anime-20261214-4/v1-cover.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-12T16:41:56.760Z",
+      "renderError": null,
+      "renderNote": "archive clip: \"Ride for Cinderella, A\" (1937), original sound; music: off (film sound); no FREESOUND_API_KEY",
+      "footageSource": "https://archive.org/details/RideforC1937",
+      "visualSource": null,
+      "dupOf": null
     },
     {
       "id": "anime-20261214-5",
@@ -204,14 +243,22 @@
       "why": "Figure-at-home punchline lands cleanly",
       "inspiredBy": "Christmas",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/anime/anime-20261214-5/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-12T16:41:57.118Z",
+      "renderError": null,
+      "renderNote": "meme template \"We Have Food at Home\"",
+      "footageSource": null,
+      "visualSource": "https://api.memegen.link/images/home/Me:_Can_I_get_the_$200_figure~q/Mom:_We_have_figures_at_home./A_ketchup_bottle_with_sunglasses.png?width=1080",
+      "dupOf": null
     },
     {
       "id": "anime-20261215-1",
@@ -241,14 +288,22 @@
       "why": "214 chapters of evidence has real edge",
       "inspiredBy": "evergreen",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/anime/anime-20261215-1/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-12T16:41:57.155Z",
+      "renderError": null,
+      "renderNote": "archive still: \"Attitudes and Health\" (1949)",
+      "footageSource": null,
+      "visualSource": "https://archive.org/details/0034_Attitudes_and_Health_10_11_45_00",
+      "dupOf": null
     },
     {
       "id": "anime-20261215-2",
@@ -285,14 +340,22 @@
       "why": "Specific show and time, clear tension",
       "inspiredBy": "The Apothecary Diaries Season 3 ep 12",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/anime/anime-20261215-2/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-12T16:41:57.705Z",
+      "renderError": null,
+      "renderNote": "meme template \"Distracted Boyfriend\"",
+      "footageSource": null,
+      "visualSource": "https://api.memegen.link/images/db/Family_Christmas_Eve_dinner/Me/12:01_AM_Apothecary_Diaries_episode.png?width=1080",
+      "dupOf": null
     },
     {
       "id": "anime-20261215-3",
@@ -322,14 +385,22 @@
       "why": "Booked Tokyo 6 times is specific",
       "inspiredBy": "airline customer data compromised",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/anime/anime-20261215-3/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-12T16:41:57.862Z",
+      "renderError": null,
+      "renderNote": "pool image (memedepot-templates)",
+      "footageSource": null,
+      "visualSource": "https://memedepot.com/cdn-cgi/imagedelivery/naCPMwxXX46-hrE49eZovw/c14cd4f9-e0b0-4633-3309-836b2757c400/width=3840",
+      "dupOf": null
     },
     {
       "id": "anime-20261215-4",
@@ -362,14 +433,23 @@
       "why": "Define win, define boss is niche",
       "inspiredBy": "A Wild Last Boss Appeared! Season 2 trending",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/anime/anime-20261215-4/v1.mp4",
+        "m/anime/anime-20261215-4/v1-cover.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-12T16:42:05.797Z",
+      "renderError": null,
+      "renderNote": "archive clip: \"Classic Television Commercials (Part I)\" (1948), original sound; music: off (film sound); no FREESOUND_API_KEY",
+      "footageSource": "https://archive.org/details/ClassicT1948",
+      "visualSource": null,
+      "dupOf": null
     },
     {
       "id": "anime-20261215-5",
@@ -399,14 +479,22 @@
       "why": "Skill tree versus cousin's job works",
       "inspiredBy": "Exiled Heavy Knight episode 25",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/anime/anime-20261215-5/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-12T16:42:06.202Z",
+      "renderError": null,
+      "renderNote": "photo 1 of 20 for \"man hoodie laptop dark room glow\"",
+      "footageSource": null,
+      "visualSource": "https://pixabay.com/photos/keyboard-computer-technology-light-5017973/",
+      "dupOf": null
     },
     {
       "id": "anime-20261216-1",
@@ -436,14 +524,22 @@
       "why": "Honest 'it was fine' with timestamp detail",
       "inspiredBy": "Firefly Wedding episode 11",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/anime/anime-20261216-1/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-12T16:42:06.368Z",
+      "renderError": null,
+      "renderNote": "pool image (memedepot-templates)",
+      "footageSource": null,
+      "visualSource": "https://memedepot.com/cdn-cgi/imagedelivery/naCPMwxXX46-hrE49eZovw/ac142ff2-ef5e-4492-f964-00a878c1fb00/width=3840",
+      "dupOf": null
     },
     {
       "id": "anime-20261216-2",
@@ -480,14 +576,28 @@
       "why": "Power-scaling roles are niche and accurate",
       "inspiredBy": "power-scaling debates",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/anime/anime-20261216-2/v1-01.jpg",
+        "m/anime/anime-20261216-2/v1-02.jpg",
+        "m/anime/anime-20261216-2/v1-03.jpg",
+        "m/anime/anime-20261216-2/v1-04.jpg",
+        "m/anime/anime-20261216-2/v1-05.jpg",
+        "m/anime/anime-20261216-2/v1-06.jpg",
+        "m/anime/anime-20261216-2/v1-07.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-12T16:42:08.050Z",
+      "renderError": null,
+      "renderNote": "photo 1 of 20 for \"friends dinner table talking\"",
+      "footageSource": null,
+      "visualSource": "https://pixabay.com/photos/people-joy-smile-holiday-friends-2295052/",
+      "dupOf": null
     },
     {
       "id": "anime-20261216-3",
@@ -517,14 +627,22 @@
       "why": "Retired knight bakery isekai is specific",
       "inspiredBy": "seasonal anime",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/anime/anime-20261216-3/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-12T16:42:08.144Z",
+      "renderError": null,
+      "renderNote": "archive still: \"Out of This World\" (1954)",
+      "footageSource": null,
+      "visualSource": "https://archive.org/details/OutofThi1954",
+      "dupOf": null
     },
     {
       "id": "anime-20261216-4",
@@ -557,14 +675,23 @@
       "why": "Flashback before penalty is vivid and fresh",
       "inspiredBy": "Sheffield United vs Burnley / PSG trending",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/anime/anime-20261216-4/v1.mp4",
+        "m/anime/anime-20261216-4/v1-cover.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-12T16:42:26.832Z",
+      "renderError": null,
+      "renderNote": "Pixabay clip pb165713 (1 of 20 for \"soccer fans cheering stadium\"); music: none (add tracks to assets/audio); no FREESOUND_API_KEY",
+      "footageSource": "https://pixabay.com/videos/id-165713/",
+      "visualSource": null,
+      "dupOf": null
     },
     {
       "id": "anime-20261216-5",
@@ -594,14 +721,22 @@
       "why": "Coat-rack guitar is specific and relatable",
       "inspiredBy": "Futsuu no Keionbu trending",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/anime/anime-20261216-5/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-12T16:42:27.203Z",
+      "renderError": null,
+      "renderNote": "photo 1 of 20 for \"acoustic guitar leaning corner room clothes\"",
+      "footageSource": null,
+      "visualSource": "https://pixabay.com/photos/guitar-room-music-style-4216326/",
+      "dupOf": null
     },
     {
       "id": "anime-20261217-1",
@@ -639,14 +774,22 @@
       "why": "Spoiled at dinner is a real fear",
       "inspiredBy": "evergreen",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/anime/anime-20261217-1/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-12T16:42:27.809Z",
+      "renderError": null,
+      "renderNote": "meme template \"Gru's Plan\"",
+      "footageSource": null,
+      "visualSource": "https://api.memegen.link/images/gru/Recommend_my_manhwa_to_my_cousin/He_binges_200_chapters_overnight/He_is_now_ahead_of_me/He_spoils_me_at_dinner.png?width=1080",
+      "dupOf": null
     },
     {
       "id": "anime-20261217-2",
@@ -676,14 +819,22 @@
       "why": "Unsent 'hey' text is a good turn",
       "inspiredBy": "Hello, I am a Witch ep 11",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/anime/anime-20261217-2/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-12T16:42:28.009Z",
+      "renderError": null,
+      "renderNote": "photo 1 of 20 for \"person typing phone night hesitant\"",
+      "footageSource": null,
+      "visualSource": "https://pixabay.com/photos/iphone-smartphone-apps-apple-inc-410324/",
+      "dupOf": null
     },
     {
       "id": "anime-20261217-3",
@@ -713,14 +864,22 @@
       "why": "Recap annoyance is spot on",
       "inspiredBy": "Seasonal anime",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/anime/anime-20261217-3/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-12T16:42:28.095Z",
+      "renderError": null,
+      "renderNote": "archive still: \"My Japan\" (1945)",
+      "footageSource": null,
+      "visualSource": "https://archive.org/details/MyJapan1945",
+      "dupOf": null
     },
     {
       "id": "anime-20261217-4",
@@ -753,14 +912,23 @@
       "why": "Translators quit is a real pain",
       "inspiredBy": "manhwa reading",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/anime/anime-20261217-4/v1.mp4",
+        "m/anime/anime-20261217-4/v1-cover.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-12T16:42:44.431Z",
+      "renderError": null,
+      "renderNote": "Pixabay clip pb142641 (1 of 20 for \"shocked man staring at phone\"); music: none (add tracks to assets/audio); no FREESOUND_API_KEY",
+      "footageSource": "https://pixabay.com/videos/id-142641/",
+      "visualSource": null,
+      "dupOf": null
     },
     {
       "id": "anime-20261217-5",
@@ -790,14 +958,22 @@
       "why": "Coaster flight is specific and funny",
       "inspiredBy": "Airline customer data compromised",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/anime/anime-20261217-5/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-12T16:42:44.779Z",
+      "renderError": null,
+      "renderNote": "photo 1 of 20 for \"airplane window night city lights\"",
+      "footageSource": null,
+      "visualSource": "https://pixabay.com/photos/airplane-airplane-window-milky-way-4252410/",
+      "dupOf": null
     },
     {
       "id": "anime-20261218-1",
@@ -835,14 +1011,22 @@
       "why": "Familiar format, decent adaptation gripe",
       "inspiredBy": "episode 12 airing this week",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/anime/anime-20261218-1/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-12T16:42:45.259Z",
+      "renderError": null,
+      "renderNote": "meme template \"Always Has Been\"",
+      "footageSource": null,
+      "visualSource": "https://api.memegen.link/images/astronaut/Wait,_the_finale_is_just_a_trailer~q/Always_has_been/Season_1/'Read_the_manhwa_to_find_out'.png?width=1080",
+      "dupOf": null
     },
     {
       "id": "anime-20261218-2",
@@ -879,14 +1063,28 @@
       "why": "No wifi in another world is sharp",
       "inspiredBy": "protagonist logic vs real life",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/anime/anime-20261218-2/v1-01.jpg",
+        "m/anime/anime-20261218-2/v1-02.jpg",
+        "m/anime/anime-20261218-2/v1-03.jpg",
+        "m/anime/anime-20261218-2/v1-04.jpg",
+        "m/anime/anime-20261218-2/v1-05.jpg",
+        "m/anime/anime-20261218-2/v1-06.jpg",
+        "m/anime/anime-20261218-2/v1-07.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-12T16:42:47.037Z",
+      "renderError": null,
+      "renderNote": "photo 1 of 20 for \"person walking rainy city night\"",
+      "footageSource": null,
+      "visualSource": "https://pixabay.com/photos/tokyo-street-alone-person-walk-5772124/",
+      "dupOf": null
     },
     {
       "id": "anime-20261218-3",
@@ -916,14 +1114,22 @@
       "why": "Relationship comparison has bite",
       "inspiredBy": "The Exiled Heavy Knight episode 25",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/anime/anime-20261218-3/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-12T16:42:47.503Z",
+      "renderError": null,
+      "renderNote": "photo 1 of 20 for \"man gaming room monitor glow night\"",
+      "footageSource": null,
+      "visualSource": "https://pixabay.com/photos/interior-design-home-office-8922413/",
+      "dupOf": null
     },
     {
       "id": "anime-20261218-4",
@@ -956,14 +1162,23 @@
       "why": "Narrator breathing hard is specific",
       "inspiredBy": "seasonal anime",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/anime/anime-20261218-4/v1.mp4",
+        "m/anime/anime-20261218-4/v1-cover.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-12T16:42:55.403Z",
+      "renderError": null,
+      "renderNote": "archive clip: \"Social-Sex Attitudes in Adolescence\" (1953), original sound; music: off (film sound); no FREESOUND_API_KEY",
+      "footageSource": "https://archive.org/details/SocialSe1953",
+      "visualSource": null,
+      "dupOf": null
     },
     {
       "id": "anime-20261218-5",
@@ -999,14 +1214,22 @@
       "why": "Relatable but generic anime complaint",
       "inspiredBy": "seasonal anime",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/anime/anime-20261218-5/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-12T16:42:55.746Z",
+      "renderError": null,
+      "renderNote": "meme template \"Futurama Fry\"",
+      "footageSource": null,
+      "visualSource": "https://api.memegen.link/images/fry/not_sure_if_it's_a_slow_burn/or_just_9_episodes_of_talking.png?width=1080",
+      "dupOf": null
     },
     {
       "id": "anime-20261219-1",
@@ -1036,14 +1259,22 @@
       "why": "Unclear and cut off, needs context",
       "inspiredBy": "The Detective Is Already Dead S2 ep 11",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/anime/anime-20261219-1/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-12T16:42:56.162Z",
+      "renderError": null,
+      "renderNote": "photo 1 of 20 for \"tired office worker desk coffee\"",
+      "footageSource": null,
+      "visualSource": "https://pixabay.com/photos/workspace-coffee-laptop-macbook-1280538/",
+      "dupOf": null
     },
     {
       "id": "anime-20261219-2",
@@ -1079,14 +1310,22 @@
       "why": "Kanji hoodie is relatable but familiar",
       "inspiredBy": "Christmas",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/anime/anime-20261219-2/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-12T16:42:56.928Z",
+      "renderError": null,
+      "renderNote": "meme template \"Drakeposting\"",
+      "footageSource": null,
+      "visualSource": "https://api.memegen.link/images/drake/Sweater_with_a_reindeer_on_it/Hoodie_with_kanji_I_can't_read.png?width=1080",
+      "dupOf": null
     },
     {
       "id": "anime-20261219-3",
@@ -1116,14 +1355,22 @@
       "why": "One Piece catch-up is well-worn",
       "inspiredBy": "ONE PIECE trending",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/anime/anime-20261219-3/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-12T16:42:57.358Z",
+      "renderError": null,
+      "renderNote": "photo 1 of 20 for \"ship at sea dramatic sky\"",
+      "footageSource": null,
+      "visualSource": "https://pixabay.com/photos/sea-ocean-boat-lighthouse-light-3121435/",
+      "dupOf": null
     },
     {
       "id": "anime-20261219-4",
@@ -1156,14 +1403,23 @@
       "why": "Ramen is ready is funny detail",
       "inspiredBy": "weekly episodes",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/anime/anime-20261219-4/v1.mp4",
+        "m/anime/anime-20261219-4/v1-cover.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-12T16:43:05.222Z",
+      "renderError": null,
+      "renderNote": "archive clip: \"Habit Patterns\" (1954), original sound; music: off (film sound); no FREESOUND_API_KEY",
+      "footageSource": "https://archive.org/details/HabitPat1954",
+      "visualSource": null,
+      "dupOf": null
     },
     {
       "id": "anime-20261219-5",
@@ -1199,14 +1455,22 @@
       "why": "Okay, but plenty of similar ones",
       "inspiredBy": "Christmas Eve",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/anime/anime-20261219-5/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-12T16:43:05.800Z",
+      "renderError": null,
+      "renderNote": "meme template \"Tuxedo Winnie the Pooh\"",
+      "footageSource": null,
+      "visualSource": "https://api.memegen.link/images/pooh/Telling_family_'I'm_staying_in'/'Sorry,_I_have_a_12:01_AM_episode.'.png?width=1080",
+      "dupOf": null
     },
     {
       "id": "anime-20261220-1",
@@ -1236,14 +1500,22 @@
       "why": "Cut groceries twist is decent",
       "inspiredBy": "austerity",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/anime/anime-20261220-1/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-12T16:43:06.203Z",
+      "renderError": null,
+      "renderNote": "photo 1 of 20 for \"ramen bowl neon night counter\"",
+      "footageSource": null,
+      "visualSource": "https://pixabay.com/photos/japan-osaka-city-urban-neon-night-9826328/",
+      "dupOf": null
     },
     {
       "id": "anime-20261220-2",
@@ -1280,14 +1552,28 @@
       "why": "Group chat types are recognizable",
       "inspiredBy": "seasonal anime weekly episodes",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/anime/anime-20261220-2/v1-01.jpg",
+        "m/anime/anime-20261220-2/v1-02.jpg",
+        "m/anime/anime-20261220-2/v1-03.jpg",
+        "m/anime/anime-20261220-2/v1-04.jpg",
+        "m/anime/anime-20261220-2/v1-05.jpg",
+        "m/anime/anime-20261220-2/v1-06.jpg",
+        "m/anime/anime-20261220-2/v1-07.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-12T16:43:07.808Z",
+      "renderError": null,
+      "renderNote": "photo 1 of 20 for \"friends texting phones night\"",
+      "footageSource": null,
+      "visualSource": "https://pixabay.com/photos/iphone-hand-girl-smartphone-500291/",
+      "dupOf": "anime-20261130-2"
     },
     {
       "id": "anime-20261220-3",
@@ -1324,14 +1610,22 @@
       "why": "Backlog joke is overdone",
       "inspiredBy": "seasonal anime",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/anime/anime-20261220-3/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-12T16:43:08.502Z",
+      "renderError": null,
+      "renderNote": "meme template \"Left Exit 12 Off Ramp\"",
+      "footageSource": null,
+      "visualSource": "https://api.memegen.link/images/exit/Finish_the_current_backlog/Add_6_new_winter_shows/Me_on_Dec_31.png?width=1080",
+      "dupOf": null
     },
     {
       "id": "anime-20261220-4",
@@ -1364,14 +1658,23 @@
       "why": "Truck-kun reorg joke is decent",
       "inspiredBy": "The Laid-Off Cheat-Granting Mage ep 11",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/anime/anime-20261220-4/v1.mp4",
+        "m/anime/anime-20261220-4/v1-cover.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-12T16:43:16.302Z",
+      "renderError": null,
+      "renderNote": "archive clip: \"Design for Dreaming\" (1956), original sound; music: off (film sound); no FREESOUND_API_KEY",
+      "footageSource": "https://archive.org/details/Designfo1956",
+      "visualSource": null,
+      "dupOf": null
     },
     {
       "id": "anime-20261220-5",
@@ -1405,14 +1708,22 @@
       "why": "Fire spell versus landlord, mild",
       "inspiredBy": "polar vortex",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/anime/anime-20261220-5/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-12T16:43:17.256Z",
+      "renderError": null,
+      "renderNote": "photo 1 of 20 for \"campfire snowy forest night\"; photo 1 of 20 for \"man wrapped in blanket cold apartment\"",
+      "footageSource": null,
+      "visualSource": "https://pixabay.com/photos/bonfire-camping-people-fire-1867275/",
+      "dupOf": null
     }
   ]
 }

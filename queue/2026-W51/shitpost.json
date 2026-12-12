@@ -33,14 +33,22 @@
       "why": "pigeon in Converse declining call, absurd and fresh",
       "inspiredBy": "Christmas Eve",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/shitpost/shitpost-20261214-1/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-12T16:46:10.080Z",
+      "renderError": null,
+      "renderNote": "pool image (memedepot-templates)",
+      "footageSource": null,
+      "visualSource": "https://memedepot.com/cdn-cgi/imagedelivery/naCPMwxXX46-hrE49eZovw/4b737f39-24cb-4215-43d4-27f342268200/width=3840",
+      "dupOf": null
     },
     {
       "id": "shitpost-20261214-2",
@@ -73,14 +81,23 @@
       "why": "coat on a chair, relatable dodge",
       "inspiredBy": "Christmas",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/shitpost/shitpost-20261214-2/v1.mp4",
+        "m/shitpost/shitpost-20261214-2/v1-cover.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-12T16:46:18.157Z",
+      "renderError": null,
+      "renderNote": "archive clip: \"How to Be Well Groomed\" (1949), original sound; music: off (film sound); no FREESOUND_API_KEY",
+      "footageSource": "https://archive.org/details/HowtoBeW1949",
+      "visualSource": null,
+      "dupOf": null
     },
     {
       "id": "shitpost-20261214-3",
@@ -110,14 +127,22 @@
       "why": "gift is the tag, tight absurd escalation",
       "inspiredBy": "austerity",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/shitpost/shitpost-20261214-3/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-12T16:46:18.623Z",
+      "renderError": null,
+      "renderNote": "photo 1 of 20 for \"single tangerine on empty plate\"",
+      "footageSource": null,
+      "visualSource": "https://pixabay.com/photos/tangerines-fruit-food-clementines-1721590/",
+      "dupOf": null
     },
     {
       "id": "shitpost-20261214-4",
@@ -154,14 +179,28 @@
       "why": "bathtub turkey escalation, great chaos",
       "inspiredBy": "Christmas",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/shitpost/shitpost-20261214-4/v1-01.jpg",
+        "m/shitpost/shitpost-20261214-4/v1-02.jpg",
+        "m/shitpost/shitpost-20261214-4/v1-03.jpg",
+        "m/shitpost/shitpost-20261214-4/v1-04.jpg",
+        "m/shitpost/shitpost-20261214-4/v1-05.jpg",
+        "m/shitpost/shitpost-20261214-4/v1-06.jpg",
+        "m/shitpost/shitpost-20261214-4/v1-07.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-12T16:46:20.734Z",
+      "renderError": null,
+      "renderNote": "photo 1 of 20 for \"kitchen cooking holiday dinner\"",
+      "footageSource": null,
+      "visualSource": "https://pixabay.com/photos/turkey-baking-traditional-homemade-10583817/",
+      "dupOf": null
     },
     {
       "id": "shitpost-20261214-5",
@@ -191,14 +230,22 @@
       "why": "sky leaving freezer door open, strong image",
       "inspiredBy": "polar vortex",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/shitpost/shitpost-20261214-5/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-12T16:46:21.175Z",
+      "renderError": null,
+      "renderNote": "photo 1 of 20 for \"frozen lake covered in ice\"",
+      "footageSource": null,
+      "visualSource": "https://pixabay.com/photos/winter-snow-nature-landscape-lake-10118465/",
+      "dupOf": null
     },
     {
       "id": "shitpost-20261215-1",
@@ -234,14 +281,22 @@
       "why": "face-down inflatable penguin, specific and sad-funny",
       "inspiredBy": "Christmas Eve",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/shitpost/shitpost-20261215-1/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-12T16:46:21.591Z",
+      "renderError": null,
+      "renderNote": "meme template \"But That's None of My Business\"",
+      "footageSource": null,
+      "visualSource": "https://api.memegen.link/images/kermit/Neighbor's_inflatable_penguin_has_been_face_down_since_Tuesday/but_that's_none_of_my_business.png?width=1080",
+      "dupOf": null
     },
     {
       "id": "shitpost-20261215-2",
@@ -274,14 +329,23 @@
       "why": "chair has rights, specific niche",
       "inspiredBy": "polar vortex",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/shitpost/shitpost-20261215-2/v1.mp4",
+        "m/shitpost/shitpost-20261215-2/v1-cover.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-12T16:46:32.101Z",
+      "renderError": null,
+      "renderNote": "Pixabay clip pb185952 (1 of 20 for \"lawn chair parking spot snow street\"); music: none (add tracks to assets/audio); no FREESOUND_API_KEY",
+      "footageSource": "https://pixabay.com/videos/id-185952/",
+      "visualSource": null,
+      "dupOf": null
     },
     {
       "id": "shitpost-20261215-3",
@@ -311,14 +375,22 @@
       "why": "dead bulb doing a bit, specific and fresh",
       "inspiredBy": "Christmas Eve",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/shitpost/shitpost-20261215-3/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-12T16:46:32.606Z",
+      "renderError": null,
+      "renderNote": "photo 1 of 20 for \"christmas lights on house at night\"",
+      "footageSource": null,
+      "visualSource": "https://pixabay.com/photos/woman-smile-model-fashion-female-7895953/",
+      "dupOf": null
     },
     {
       "id": "shitpost-20261215-4",
@@ -348,14 +420,22 @@
       "why": "ice with a backstory, great escalation",
       "inspiredBy": "polar vortex",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/shitpost/shitpost-20261215-4/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-12T16:46:33.051Z",
+      "renderError": null,
+      "renderNote": "photo 1 of 20 for \"scraping ice off frozen car windshield\"",
+      "footageSource": null,
+      "visualSource": "https://pixabay.com/photos/car-vehicle-ford-classic-498244/",
+      "dupOf": null
     },
     {
       "id": "shitpost-20261215-5",
@@ -391,14 +471,22 @@
       "why": "sun leaving mid-sentence is a nice image",
       "inspiredBy": "Winter solstice",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/shitpost/shitpost-20261215-5/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-12T16:46:33.884Z",
+      "renderError": null,
+      "renderNote": "meme template \"Drakeposting\"",
+      "footageSource": null,
+      "visualSource": "https://api.memegen.link/images/drake/Sunset_at_8:45_PM_in_June/Sunset_at_4:34_PM,_sun_leaves_mid--sentence.png?width=1080",
+      "dupOf": null
     },
     {
       "id": "shitpost-20261216-1",
@@ -428,14 +516,22 @@
       "why": "'hands are a rumor' with biplane, chaotic",
       "inspiredBy": "polar vortex",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/shitpost/shitpost-20261216-1/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-12T16:46:33.919Z",
+      "renderError": null,
+      "renderNote": "archive still: \"Breath-Takers, 2\"",
+      "footageSource": null,
+      "visualSource": "https://archive.org/details/breath_takers_2",
+      "dupOf": null
     },
     {
       "id": "shitpost-20261216-2",
@@ -468,14 +564,23 @@
       "why": "nobody blink, caught Santa handwriting",
       "inspiredBy": "Christmas",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/shitpost/shitpost-20261216-2/v1.mp4",
+        "m/shitpost/shitpost-20261216-2/v1-cover.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-12T16:46:42.443Z",
+      "renderError": null,
+      "renderNote": "archive clip: \"About Bananas\" (1935), original sound; music: off (film sound); no FREESOUND_API_KEY",
+      "footageSource": "https://archive.org/details/AboutBan1935",
+      "visualSource": null,
+      "dupOf": null
     },
     {
       "id": "shitpost-20261216-3",
@@ -511,14 +616,22 @@
       "why": "'chilled' pipes pun, relatable but familiar",
       "inspiredBy": "polar vortex",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/shitpost/shitpost-20261216-3/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-12T16:46:43.807Z",
+      "renderError": null,
+      "renderNote": "meme template \"This is Fine\"",
+      "footageSource": null,
+      "visualSource": "https://api.memegen.link/images/fine/Polar_vortex._Pipes:_'thinking_about_it.'/it's_not_frozen._it's_chilled..png?width=1080",
+      "dupOf": null
     },
     {
       "id": "shitpost-20261216-4",
@@ -555,14 +668,28 @@
       "why": "Gary the coat has a seat, escalates well",
       "inspiredBy": "polar vortex",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/shitpost/shitpost-20261216-4/v1-01.jpg",
+        "m/shitpost/shitpost-20261216-4/v1-02.jpg",
+        "m/shitpost/shitpost-20261216-4/v1-03.jpg",
+        "m/shitpost/shitpost-20261216-4/v1-04.jpg",
+        "m/shitpost/shitpost-20261216-4/v1-05.jpg",
+        "m/shitpost/shitpost-20261216-4/v1-06.jpg",
+        "m/shitpost/shitpost-20261216-4/v1-07.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-12T16:46:45.931Z",
+      "renderError": null,
+      "renderNote": "photo 1 of 20 for \"snowy street winter coat\"",
+      "footageSource": null,
+      "visualSource": "https://pixabay.com/photos/winter-road-trees-alley-street-7676946/",
+      "dupOf": null
     },
     {
       "id": "shitpost-20261216-5",
@@ -598,14 +725,22 @@
       "why": "unimpressed cat and tangerine, decent specificity",
       "inspiredBy": "austerity",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/shitpost/shitpost-20261216-5/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-12T16:46:46.529Z",
+      "renderError": null,
+      "renderNote": "meme template \"Woman Yelling at a Cat\"",
+      "footageSource": null,
+      "visualSource": "https://api.memegen.link/images/woman-cat/Mom:_It's_an_austerity_Christmas._Gifts_are_'vibes.'/Cat_at_the_table,_unimpressed_by_one_tangerine.png?width=1080",
+      "dupOf": null
     },
     {
       "id": "shitpost-20261217-1",
@@ -635,14 +770,22 @@
       "why": "'don't make it weird' sun voice works",
       "inspiredBy": "Winter solstice",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/shitpost/shitpost-20261217-1/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-12T16:46:47.103Z",
+      "renderError": null,
+      "renderNote": "photo 1 of 20 for \"low winter sun over empty street\"",
+      "footageSource": null,
+      "visualSource": "https://pixabay.com/photos/architecture-avenue-buildings-city-1846023/",
+      "dupOf": null
     },
     {
       "id": "shitpost-20261217-2",
@@ -675,14 +818,23 @@
       "why": "talking cookies dream line, fun",
       "inspiredBy": "Christmas Eve",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/shitpost/shitpost-20261217-2/v1.mp4",
+        "m/shitpost/shitpost-20261217-2/v1-cover.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-12T16:46:54.602Z",
+      "renderError": null,
+      "renderNote": "archive clip: \"Good Eating Habits\" (1951), original sound; music: off (film sound); no FREESOUND_API_KEY",
+      "footageSource": "https://archive.org/details/GoodEati1951",
+      "visualSource": null,
+      "dupOf": null
     },
     {
       "id": "shitpost-20261217-3",
@@ -718,14 +870,22 @@
       "why": "dishwasher hiding spot is specific and sharp",
       "inspiredBy": "Christmas Eve",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/shitpost/shitpost-20261217-3/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-12T16:46:55.339Z",
+      "renderError": null,
+      "renderNote": "meme template \"Tuxedo Winnie the Pooh\"",
+      "footageSource": null,
+      "visualSource": "https://api.memegen.link/images/pooh/Hiding_presents_in_the_closet/Hiding_presents_in_the_dishwasher._Nobody_runs_it..png?width=1080",
+      "dupOf": null
     },
     {
       "id": "shitpost-20261217-4",
@@ -755,14 +915,22 @@
       "why": "box it came in, bow +1 effort",
       "inspiredBy": "Christmas Eve",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/shitpost/shitpost-20261217-4/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-12T16:46:55.798Z",
+      "renderError": null,
+      "renderNote": "photo 1 of 20 for \"messy gift wrapping table tape scissors\"",
+      "footageSource": null,
+      "visualSource": "https://pixabay.com/photos/merry-christmas-gifts-background-2998593/",
+      "dupOf": null
     },
     {
       "id": "shitpost-20261217-5",
@@ -796,14 +964,22 @@
       "why": "'no notes' sun versus is good",
       "inspiredBy": "Winter solstice",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/shitpost/shitpost-20261217-5/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-12T16:46:56.853Z",
+      "renderError": null,
+      "renderNote": "photo 1 of 20 for \"sunny beach summer evening\"; photo 1 of 20 for \"gray winter sky bare trees\"",
+      "footageSource": null,
+      "visualSource": "https://pixabay.com/photos/beach-sea-sand-thailand-4852830/",
+      "dupOf": null
     },
     {
       "id": "shitpost-20261218-1",
@@ -833,14 +1009,22 @@
       "why": "flight to nowhere compensation lands",
       "inspiredBy": "airline customer data compromised",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/shitpost/shitpost-20261218-1/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-12T16:46:57.292Z",
+      "renderError": null,
+      "renderNote": "photo 1 of 20 for \"airport baggage claim empty carousel\"",
+      "footageSource": null,
+      "visualSource": "https://pixabay.com/photos/luggage-band-conveyor-belt-treadmill-64390/",
+      "dupOf": null
     },
     {
       "id": "shitpost-20261218-2",
@@ -873,14 +1057,23 @@
       "why": "14 pages with tabs, relatable",
       "inspiredBy": "austerity",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/shitpost/shitpost-20261218-2/v1.mp4",
+        "m/shitpost/shitpost-20261218-2/v1-cover.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-12T16:47:05.007Z",
+      "renderError": null,
+      "renderNote": "archive clip: \"Cindy Goes to a Party\" (1955), original sound; music: off (film sound); no FREESOUND_API_KEY",
+      "footageSource": "https://archive.org/details/CindyGoe1955",
+      "visualSource": null,
+      "dupOf": null
     },
     {
       "id": "shitpost-20261218-3",
@@ -914,14 +1107,22 @@
       "why": "drawer of 40 dead pens, specific",
       "inspiredBy": "Christmas Eve",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/shitpost/shitpost-20261218-3/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-12T16:47:05.839Z",
+      "renderError": null,
+      "renderNote": "photo 1 of 20 for \"cozy christmas fireplace hot cocoa\"; photo 1 of 20 for \"messy drawer pens tape scissors\"",
+      "footageSource": null,
+      "visualSource": "https://pixabay.com/photos/christmas-coffee-hot-chocolate-9223827/",
+      "dupOf": null
     },
     {
       "id": "shitpost-20261218-4",
@@ -958,14 +1159,28 @@
       "why": "pigeon legal strategy, specific details",
       "inspiredBy": "winter solstice",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/shitpost/shitpost-20261218-4/v1-01.jpg",
+        "m/shitpost/shitpost-20261218-4/v1-02.jpg",
+        "m/shitpost/shitpost-20261218-4/v1-03.jpg",
+        "m/shitpost/shitpost-20261218-4/v1-04.jpg",
+        "m/shitpost/shitpost-20261218-4/v1-05.jpg",
+        "m/shitpost/shitpost-20261218-4/v1-06.jpg",
+        "m/shitpost/shitpost-20261218-4/v1-07.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-12T16:47:08.758Z",
+      "renderError": null,
+      "renderNote": "photo 1 of 20 for \"pigeons winter city\"",
+      "footageSource": null,
+      "visualSource": "https://pixabay.com/photos/amsterdam-dam-square-child-pigeons-6823002/",
+      "dupOf": null
     },
     {
       "id": "shitpost-20261218-5",
@@ -1003,14 +1218,22 @@
       "why": "polar vortex hugging turkey is funny",
       "inspiredBy": "Christmas Eve / polar vortex",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/shitpost/shitpost-20261218-5/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-12T16:47:09.494Z",
+      "renderError": null,
+      "renderNote": "meme template \"Gru's Plan\"",
+      "footageSource": null,
+      "visualSource": "https://api.memegen.link/images/gru/Host_Christmas_dinner_this_year/Buy_a_22--pound_turkey/Start_defrosting_on_Dec_24/Turkey_is_a_rock._Polar_vortex_hugging_it..png?width=1080",
+      "dupOf": null
     },
     {
       "id": "shitpost-20261219-1",
@@ -1040,14 +1263,22 @@
       "why": "pigeon callback, leans on other memes",
       "inspiredBy": "airline customer data compromised",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/shitpost/shitpost-20261219-1/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-12T16:47:09.851Z",
+      "renderError": null,
+      "renderNote": "photo 1 of 20 for \"funny animal staring camera\"",
+      "footageSource": null,
+      "visualSource": "https://pixabay.com/photos/photographer-frog-photo-shoot-fun-1080016/",
+      "dupOf": null
     },
     {
       "id": "shitpost-20261219-2",
@@ -1080,14 +1311,23 @@
       "why": "plane is a rumor, good line",
       "inspiredBy": "airline customer data compromised",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/shitpost/shitpost-20261219-2/v1.mp4",
+        "m/shitpost/shitpost-20261219-2/v1-cover.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-12T16:47:17.674Z",
+      "renderError": null,
+      "renderNote": "archive clip: \"Don't Be a Sucker\" (1947), original sound; music: off (film sound); no FREESOUND_API_KEY",
+      "footageSource": "https://archive.org/details/DontBeaS1947",
+      "visualSource": null,
+      "dupOf": null
     },
     {
       "id": "shitpost-20261219-3",
@@ -1124,14 +1364,22 @@
       "why": "middle seat exposed, relatable twist",
       "inspiredBy": "airline customer data compromised",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/shitpost/shitpost-20261219-3/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-12T16:47:18.232Z",
+      "renderError": null,
+      "renderNote": "meme template \"Panik Kalm Panik\"",
+      "footageSource": null,
+      "visualSource": "https://api.memegen.link/images/panik-kalm-panik/Airline:_your_data_was_compromised/They_only_got_my_seat_preferences/Now_everyone_knows_I_choose_the_middle_seat.png?width=1080",
+      "dupOf": null
     },
     {
       "id": "shitpost-20261219-4",
@@ -1161,14 +1409,22 @@
       "why": "clocked in and already gone, tidy",
       "inspiredBy": "Winter solstice",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/shitpost/shitpost-20261219-4/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-12T16:47:18.626Z",
+      "renderError": null,
+      "renderNote": "photo 1 of 20 for \"sunset over empty parking lot winter\"",
+      "footageSource": null,
+      "visualSource": "https://pixabay.com/photos/brick-wall-empty-lighted-night-1834446/",
+      "dupOf": null
     },
     {
       "id": "shitpost-20261219-5",
@@ -1198,14 +1454,22 @@
       "why": "niche football pigeon, specific",
       "inspiredBy": "sheffield united vs burnley",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/shitpost/shitpost-20261219-5/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-12T16:47:19.173Z",
+      "renderError": null,
+      "renderNote": "photo 1 of 20 for \"pigeon standing on soccer pitch rain\"",
+      "footageSource": null,
+      "visualSource": "https://pixabay.com/photos/soccer-sport-ball-football-field-3471402/",
+      "dupOf": null
     },
     {
       "id": "shitpost-20261220-1",
@@ -1235,14 +1499,22 @@
       "why": "pie left a note, sweet absurdity",
       "inspiredBy": "Christmas",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/shitpost/shitpost-20261220-1/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-12T16:47:19.390Z",
+      "renderError": null,
+      "renderNote": "pool image (memedepot-templates)",
+      "footageSource": null,
+      "visualSource": "https://memedepot.com/cdn-cgi/imagedelivery/naCPMwxXX46-hrE49eZovw/202f0003-0150-4464-5a48-36ea7112fc00/width=3840",
+      "dupOf": null
     },
     {
       "id": "shitpost-20261220-2",
@@ -1275,14 +1547,23 @@
       "why": "stocking took even the frame, funny visual",
       "inspiredBy": "Christmas",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/shitpost/shitpost-20261220-2/v1.mp4",
+        "m/shitpost/shitpost-20261220-2/v1-cover.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-12T16:47:27.746Z",
+      "renderError": null,
+      "renderNote": "archive clip: \"Our Enemy: The Japanese\" (1943), original sound; music: off (film sound); no FREESOUND_API_KEY",
+      "footageSource": "https://archive.org/details/OurEnemy1943",
+      "visualSource": null,
+      "dupOf": null
     },
     {
       "id": "shitpost-20261220-3",
@@ -1312,14 +1593,22 @@
       "why": "snack range still excellent, good",
       "inspiredBy": "polar vortex",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/shitpost/shitpost-20261220-3/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-12T16:47:28.205Z",
+      "renderError": null,
+      "renderNote": "photo 1 of 20 for \"person bundled in huge winter coat snow\"",
+      "footageSource": null,
+      "visualSource": "https://pixabay.com/photos/cow-snow-winter-animal-pasture-10595158/",
+      "dupOf": null
     },
     {
       "id": "shitpost-20261220-4",
@@ -1356,14 +1645,28 @@
       "why": "good escalation, tangerine and future gift photo",
       "inspiredBy": "austerity",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/shitpost/shitpost-20261220-4/v1-01.jpg",
+        "m/shitpost/shitpost-20261220-4/v1-02.jpg",
+        "m/shitpost/shitpost-20261220-4/v1-03.jpg",
+        "m/shitpost/shitpost-20261220-4/v1-04.jpg",
+        "m/shitpost/shitpost-20261220-4/v1-05.jpg",
+        "m/shitpost/shitpost-20261220-4/v1-06.jpg",
+        "m/shitpost/shitpost-20261220-4/v1-07.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-12T16:47:30.458Z",
+      "renderError": null,
+      "renderNote": "photo 1 of 20 for \"wrapped gifts table\"",
+      "footageSource": null,
+      "visualSource": "https://pixabay.com/photos/gift-box-christmas-present-3587237/",
+      "dupOf": null
     },
     {
       "id": "shitpost-20261220-5",
@@ -1400,14 +1703,22 @@
       "why": "blanket in car, relatable but mild",
       "inspiredBy": "polar vortex",
       "status": "pending",
-      "needsRender": true,
-      "renderVersion": 0,
+      "needsRender": false,
+      "renderVersion": 1,
       "approvedVersion": null,
-      "media": [],
+      "media": [
+        "m/shitpost/shitpost-20261220-5/v1-feed.jpg"
+      ],
       "attempts": 0,
       "lastError": null,
       "igMediaId": null,
-      "postedAt": null
+      "postedAt": null,
+      "renderedAt": "2026-12-12T16:47:31.008Z",
+      "renderError": null,
+      "renderNote": "meme template \"Panik Kalm Panik\"",
+      "footageSource": null,
+      "visualSource": "https://api.memegen.link/images/panik-kalm-panik/Forecast_says_polar_vortex/You_own_a_14--pound_blanket/The_blanket_is_in_the_car.png?width=1080",
+      "dupOf": null
     }
   ]
 }
