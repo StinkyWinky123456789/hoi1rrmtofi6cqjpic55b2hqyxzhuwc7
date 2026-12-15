@@ -1698,7 +1698,7 @@
       "score": 5,
       "why": "Hail the size of opinions has bite",
       "inspiredBy": "denver weather",
-      "status": "pending",
+      "status": "missed",
       "needsRender": false,
       "renderVersion": 1,
       "approvedVersion": null,
@@ -1706,7 +1706,7 @@
         "m/shitpost/shitpost-20261213-5/v1-feed.jpg"
       ],
       "attempts": 0,
-      "lastError": null,
+      "lastError": "not approved within 12h of its slot",
       "igMediaId": null,
       "postedAt": null,
       "renderedAt": "2026-12-05T16:22:02.511Z",
