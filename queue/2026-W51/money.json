@@ -949,7 +949,7 @@
       "score": 5,
       "why": "Joke on bettor, but Cheems is tired",
       "inspiredBy": "Christmas/betting",
-      "status": "pending",
+      "status": "missed",
       "needsRender": false,
       "renderVersion": 1,
       "approvedVersion": null,
@@ -957,7 +957,7 @@
         "m/money/money-20261217-5/v1-feed.jpg"
       ],
       "attempts": 0,
-      "lastError": null,
+      "lastError": "not approved within 12h of its slot",
       "igMediaId": null,
       "postedAt": null,
       "renderedAt": "2026-12-12T16:45:31.814Z",
