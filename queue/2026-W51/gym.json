@@ -812,7 +812,7 @@
       "score": 6,
       "why": "New shoes asking bench broken is sharp",
       "inspiredBy": "January resolution crowd",
-      "status": "pending",
+      "status": "missed",
       "needsRender": false,
       "renderVersion": 1,
       "approvedVersion": null,
@@ -820,7 +820,7 @@
         "m/gym/gym-20261217-2/v1-feed.jpg"
       ],
       "attempts": 0,
-      "lastError": null,
+      "lastError": "not approved within 12h of its slot",
       "igMediaId": null,
       "postedAt": null,
       "renderedAt": "2026-12-12T16:43:59.360Z",
