@@ -1217,7 +1217,7 @@
       "score": 6,
       "why": "polar vortex hugging turkey is funny",
       "inspiredBy": "Christmas Eve / polar vortex",
-      "status": "pending",
+      "status": "missed",
       "needsRender": false,
       "renderVersion": 1,
       "approvedVersion": null,
@@ -1225,7 +1225,7 @@
         "m/shitpost/shitpost-20261218-5/v1-feed.jpg"
       ],
       "attempts": 0,
-      "lastError": null,
+      "lastError": "not approved within 12h of its slot",
       "igMediaId": null,
       "postedAt": null,
       "renderedAt": "2026-12-12T16:47:09.494Z",

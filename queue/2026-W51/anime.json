@@ -1161,7 +1161,7 @@
       "score": 6,
       "why": "Narrator breathing hard is specific",
       "inspiredBy": "seasonal anime",
-      "status": "pending",
+      "status": "missed",
       "needsRender": false,
       "renderVersion": 1,
       "approvedVersion": null,
@@ -1170,7 +1170,7 @@
         "m/anime/anime-20261218-4/v1-cover.jpg"
       ],
       "attempts": 0,
-      "lastError": null,
+      "lastError": "not approved within 12h of its slot",
       "igMediaId": null,
       "postedAt": null,
       "renderedAt": "2026-12-12T16:42:55.403Z",
