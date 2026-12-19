@@ -1007,7 +1007,7 @@
       "score": 5,
       "why": "Post-leg-day parking lot, familiar but fun",
       "inspiredBy": "evergreen",
-      "status": "pending",
+      "status": "missed",
       "needsRender": false,
       "renderVersion": 1,
       "approvedVersion": null,
@@ -1016,7 +1016,7 @@
         "m/gym/gym-20261218-1/v1-cover.jpg"
       ],
       "attempts": 0,
-      "lastError": null,
+      "lastError": "not approved within 12h of its slot",
       "igMediaId": null,
       "postedAt": null,
       "renderedAt": "2026-12-12T16:44:08.168Z",
