@@ -1491,7 +1491,7 @@
       "score": 5,
       "why": "Googling 'is this normal' is relatable",
       "inspiredBy": "S&P down 3.2% over 5 days",
-      "status": "pending",
+      "status": "missed",
       "needsRender": false,
       "renderVersion": 1,
       "approvedVersion": null,
@@ -1499,7 +1499,7 @@
         "m/money/money-20261220-1/v1-feed.jpg"
       ],
       "attempts": 0,
-      "lastError": null,
+      "lastError": "not approved within 12h of its slot",
       "igMediaId": null,
       "postedAt": null,
       "renderedAt": "2026-12-12T16:45:59.764Z",
